@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## V1.0.1-beta.20 build20261123001 (2026-11-23)
+
+- Added support for right touch panel slide gestures on compatible ABMate devices.
+- Renamed the touch panel slide operations to `leftTouchSlideBackwardToForward` and `leftTouchSlideForwardToBackward` (previously `touchSlideBackwardToForward` and `touchSlideForwardToBackward`); existing integrations must update references to the new names.
+- Added a whisper mode toggle function that apps can assign to a device button or gesture on compatible devices.
+
 ## V1.0.1-beta.19 build20261118001 (2026-11-18)
 
 - Fixed an issue where ABMate devices could return outdated device information and status after disconnecting and reconnecting.

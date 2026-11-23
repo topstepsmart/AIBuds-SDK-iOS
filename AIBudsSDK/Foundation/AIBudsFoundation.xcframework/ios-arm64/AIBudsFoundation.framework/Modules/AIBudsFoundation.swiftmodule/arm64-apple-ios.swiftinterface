@@ -1008,6 +1008,7 @@ extension AIBudsFoundation::DeviceApp : Swift::CustomDebugStringConvertible {
   case videoRecordToggle = 12
   case audioRecordToggle = 13
   case localBluetoothToggle = 14
+  case whisperModeToggle = 15
   public init?(rawValue: Swift::Int)
   public typealias RawValue = Swift::Int
   public var rawValue: Swift::Int {
@@ -1058,8 +1059,10 @@ extension AIBudsFoundation::DeviceFunction : Swift::CustomDebugStringConvertible
   case rightButton2DoubleClick = 0x1F
   case leftButton2LongPress = 0x20
   case rightButton2LongPress = 0x21
-  case touchSlideBackwardToForward = 0x22
-  case touchSlideForwardToBackward = 0x23
+  case leftTouchSlideBackwardToForward = 0x22
+  case leftTouchSlideForwardToBackward = 0x23
+  case rightTouchSlideBackwardToForward = 0x24
+  case rightTouchSlideForwardToBackward = 0x25
   public init?(rawValue: Swift::Int)
   public typealias RawValue = Swift::Int
   public var rawValue: Swift::Int {

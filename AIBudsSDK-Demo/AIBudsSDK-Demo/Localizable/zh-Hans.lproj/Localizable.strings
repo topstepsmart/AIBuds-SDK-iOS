@@ -488,8 +488,10 @@
 "LocKey.OperationRightButton2DoubleClick" = "右耳按键 2 双击";
 "LocKey.OperationLeftButton2LongPress" = "左耳按键 2 长按";
 "LocKey.OperationRightButton2LongPress" = "右耳按键 2 长按";
-"LocKey.OperationTouchSlideBackwardToForward" = "触摸滑动 后往前";
-"LocKey.OperationTouchSlideForwardToBackward" = "触摸滑动 前往后";
+"LocKey.OperationLeftTouchSlideBackwardToForward" = "左触摸滑动 后往前";
+"LocKey.OperationLeftTouchSlideForwardToBackward" = "左触摸滑动 前往后";
+"LocKey.OperationRightTouchSlideBackwardToForward" = "右触摸滑动 后往前";
+"LocKey.OperationRightTouchSlideForwardToBackward" = "右触摸滑动 前往后";
 
 "LocKey.FunctionNone" = "无";
 "LocKey.FunctionRedial" = "重拨";
@@ -506,6 +508,7 @@
 "LocKey.FunctionVideoRecordToggle" = "视频录制切换";
 "LocKey.FunctionAudioRecordToggle" = "音频录制切换";
 "LocKey.FunctionLocalBluetoothToggle" = "本地/蓝牙切换";
+"LocKey.FunctionWhisperModeToggle" = "私语模式切换";
 "LocKey.FunctionUnknown" = "未知";
 
 "LocKey.AssignPhysicalOperations" = "自定义按键功能";

@@ -489,8 +489,10 @@
 "LocKey.OperationRightButton2DoubleClick" = "Right Button 2 Double Click";
 "LocKey.OperationLeftButton2LongPress" = "Left Button 2 Long Press";
 "LocKey.OperationRightButton2LongPress" = "Right Button 2 Long Press";
-"LocKey.OperationTouchSlideBackwardToForward" = "Touch Slide Backward To Forward";
-"LocKey.OperationTouchSlideForwardToBackward" = "Touch Slide Forward To Backward";
+"LocKey.OperationLeftTouchSlideBackwardToForward" = "Left Touch Slide Backward To Forward";
+"LocKey.OperationLeftTouchSlideForwardToBackward" = "Left Touch Slide Forward To Backward";
+"LocKey.OperationRightTouchSlideBackwardToForward" = "Right Touch Slide Backward To Forward";
+"LocKey.OperationRightTouchSlideForwardToBackward" = "Right Touch Slide Forward To Backward";
 
 "LocKey.FunctionNone" = "None";
 "LocKey.FunctionRedial" = "Redial";
@@ -507,6 +509,7 @@
 "LocKey.FunctionVideoRecordToggle" = "Video Record Toggle";
 "LocKey.FunctionAudioRecordToggle" = "Audio Record Toggle";
 "LocKey.FunctionLocalBluetoothToggle" = "Local / Bluetooth Toggle";
+"LocKey.FunctionWhisperModeToggle" = "Whisper Mode Toggle";
 "LocKey.FunctionUnknown" = "Unknown";
 
 "LocKey.AssignPhysicalOperations" = "Assign Physical Operations";

@@ -27850,6 +27850,48 @@
             "fixedbinaryorder": 14
           },
           {
+            "kind": "Var",
+            "name": "whisperModeToggle",
+            "printedName": "whisperModeToggle",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(AIBudsFoundation.DeviceFunction.Type) -> AIBudsFoundation.DeviceFunction",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DeviceFunction",
+                    "printedName": "AIBudsFoundation.DeviceFunction",
+                    "usr": "c:@M@AIBudsFoundation@E@AIBudsDeviceFunction"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "AIBudsFoundation.DeviceFunction.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "DeviceFunction",
+                        "printedName": "AIBudsFoundation.DeviceFunction",
+                        "usr": "c:@M@AIBudsFoundation@E@AIBudsDeviceFunction"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@AIBudsFoundation@E@AIBudsDeviceFunction@AIBudsDeviceFunctionWhisperModeToggle",
+            "mangledName": "$s16AIBudsFoundation14DeviceFunctionO17whisperModeToggleyA2CmF",
+            "moduleName": "AIBudsFoundation",
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "fixedbinaryorder": 15
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(rawValue:)",
@@ -29325,8 +29367,8 @@
           },
           {
             "kind": "Var",
-            "name": "touchSlideBackwardToForward",
-            "printedName": "touchSlideBackwardToForward",
+            "name": "leftTouchSlideBackwardToForward",
+            "printedName": "leftTouchSlideBackwardToForward",
             "children": [
               {
                 "kind": "TypeFunc",
@@ -29356,8 +29398,8 @@
               }
             ],
             "declKind": "EnumElement",
-            "usr": "c:@M@AIBudsFoundation@E@AIBudsDeviceOperation@AIBudsDeviceOperationTouchSlideBackwardToForward",
-            "mangledName": "$s16AIBudsFoundation15DeviceOperationO27touchSlideBackwardToForwardyA2CmF",
+            "usr": "c:@M@AIBudsFoundation@E@AIBudsDeviceOperation@AIBudsDeviceOperationLeftTouchSlideBackwardToForward",
+            "mangledName": "$s16AIBudsFoundation15DeviceOperationO31leftTouchSlideBackwardToForwardyA2CmF",
             "moduleName": "AIBudsFoundation",
             "declAttributes": [
               "RawDocComment",
@@ -29367,8 +29409,8 @@
           },
           {
             "kind": "Var",
-            "name": "touchSlideForwardToBackward",
-            "printedName": "touchSlideForwardToBackward",
+            "name": "leftTouchSlideForwardToBackward",
+            "printedName": "leftTouchSlideForwardToBackward",
             "children": [
               {
                 "kind": "TypeFunc",
@@ -29398,14 +29440,98 @@
               }
             ],
             "declKind": "EnumElement",
-            "usr": "c:@M@AIBudsFoundation@E@AIBudsDeviceOperation@AIBudsDeviceOperationTouchSlideForwardToBackward",
-            "mangledName": "$s16AIBudsFoundation15DeviceOperationO27touchSlideForwardToBackwardyA2CmF",
+            "usr": "c:@M@AIBudsFoundation@E@AIBudsDeviceOperation@AIBudsDeviceOperationLeftTouchSlideForwardToBackward",
+            "mangledName": "$s16AIBudsFoundation15DeviceOperationO31leftTouchSlideForwardToBackwardyA2CmF",
             "moduleName": "AIBudsFoundation",
             "declAttributes": [
               "RawDocComment",
               "ObjC"
             ],
             "fixedbinaryorder": 28
+          },
+          {
+            "kind": "Var",
+            "name": "rightTouchSlideBackwardToForward",
+            "printedName": "rightTouchSlideBackwardToForward",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(AIBudsFoundation.DeviceOperation.Type) -> AIBudsFoundation.DeviceOperation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DeviceOperation",
+                    "printedName": "AIBudsFoundation.DeviceOperation",
+                    "usr": "c:@M@AIBudsFoundation@E@AIBudsDeviceOperation"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "AIBudsFoundation.DeviceOperation.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "DeviceOperation",
+                        "printedName": "AIBudsFoundation.DeviceOperation",
+                        "usr": "c:@M@AIBudsFoundation@E@AIBudsDeviceOperation"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@AIBudsFoundation@E@AIBudsDeviceOperation@AIBudsDeviceOperationRightTouchSlideBackwardToForward",
+            "mangledName": "$s16AIBudsFoundation15DeviceOperationO32rightTouchSlideBackwardToForwardyA2CmF",
+            "moduleName": "AIBudsFoundation",
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "fixedbinaryorder": 29
+          },
+          {
+            "kind": "Var",
+            "name": "rightTouchSlideForwardToBackward",
+            "printedName": "rightTouchSlideForwardToBackward",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(AIBudsFoundation.DeviceOperation.Type) -> AIBudsFoundation.DeviceOperation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DeviceOperation",
+                    "printedName": "AIBudsFoundation.DeviceOperation",
+                    "usr": "c:@M@AIBudsFoundation@E@AIBudsDeviceOperation"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "AIBudsFoundation.DeviceOperation.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "DeviceOperation",
+                        "printedName": "AIBudsFoundation.DeviceOperation",
+                        "usr": "c:@M@AIBudsFoundation@E@AIBudsDeviceOperation"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@AIBudsFoundation@E@AIBudsDeviceOperation@AIBudsDeviceOperationRightTouchSlideForwardToBackward",
+            "mangledName": "$s16AIBudsFoundation15DeviceOperationO32rightTouchSlideForwardToBackwardyA2CmF",
+            "moduleName": "AIBudsFoundation",
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "fixedbinaryorder": 30
           },
           {
             "kind": "Constructor",
@@ -74912,21 +75038,21 @@
       "kind": "StringLiteral",
       "offset": 257,
       "length": 15,
-      "value": "\"1.0.1-beta.19\""
+      "value": "\"1.0.1-beta.20\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 388,
       "length": 13,
-      "value": "\"20261118001\""
+      "value": "\"20261123001\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 503,
       "length": 12,
-      "value": "\"2026-11-18\""
+      "value": "\"2026-11-23\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/Battery(电量)\/BatteryInfoModel.swift",
@@ -77701,6 +77827,13 @@
       "value": "14"
     },
     {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/Defines(定义)\/DeviceOperation(设备操作)\/DeviceFunction.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1311,
+      "length": 2,
+      "value": "15"
+    },
+    {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/Defines(定义)\/DeviceOperation(设备操作)\/DeviceOperation.swift",
       "kind": "IntegerLiteral",
       "offset": 339,
@@ -77892,16 +78025,30 @@
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/Defines(定义)\/DeviceOperation(设备操作)\/DeviceOperation.swift",
       "kind": "IntegerLiteral",
-      "offset": 2354,
+      "offset": 2363,
       "length": 4,
       "value": "0x22"
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/Defines(定义)\/DeviceOperation(设备操作)\/DeviceOperation.swift",
       "kind": "IntegerLiteral",
-      "offset": 2438,
+      "offset": 2456,
       "length": 4,
       "value": "0x23"
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/Defines(定义)\/DeviceOperation(设备操作)\/DeviceOperation.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2551,
+      "length": 4,
+      "value": "0x24"
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/Defines(定义)\/DeviceOperation(设备操作)\/DeviceOperation.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2646,
+      "length": 4,
+      "value": "0x25"
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/Defines(定义)\/FileManage(文件管理)\/FileDeletingProgressEvent.swift",

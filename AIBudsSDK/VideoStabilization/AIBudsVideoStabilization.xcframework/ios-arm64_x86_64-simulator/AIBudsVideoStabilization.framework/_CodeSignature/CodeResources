@@ -10,11 +10,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		cV3rPeXwGWXGB1/qFtNsZHukBlY=
+		kHJ8zK1SgBkNG+cToHySFPQvlJY=
 		</data>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		6jyezIkF9GucwDyI+FTEpTLrXug=
+		RtW7g3mGxR6CFXvlfrLXeZun504=
 		</data>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		6jyezIkF9GucwDyI+FTEpTLrXug=
+		RtW7g3mGxR6CFXvlfrLXeZun504=
 		</data>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -62,7 +62,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			swY8myxHLjFMkCZDSYl6V1uwtQ7Tjc6aKWjgBUIwWqQ=
+			Yr2PBpCsEsgXN9a3vwqv48Gu/BWZWExbyRRyF0NKvxI=
 			</data>
 		</dict>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -90,7 +90,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			swY8myxHLjFMkCZDSYl6V1uwtQ7Tjc6aKWjgBUIwWqQ=
+			Yr2PBpCsEsgXN9a3vwqv48Gu/BWZWExbyRRyF0NKvxI=
 			</data>
 		</dict>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>

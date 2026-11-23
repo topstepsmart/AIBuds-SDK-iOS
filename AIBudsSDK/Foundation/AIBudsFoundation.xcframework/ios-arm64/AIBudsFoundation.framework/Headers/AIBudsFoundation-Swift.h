@@ -740,6 +740,8 @@ typedef SWIFT_ENUM_NAMED(NSInteger, AIBudsDeviceFunction, "DeviceFunction", open
   AIBudsDeviceFunctionAudioRecordToggle = 13,
 /// Local / Bluetooth playback toggle
   AIBudsDeviceFunctionLocalBluetoothToggle = 14,
+/// Enter / exit whisper mode
+  AIBudsDeviceFunctionWhisperModeToggle = 15,
 };
 
 /// Describes hardware-related guidance, input configuration, and charging operation permissions for a device.
@@ -859,10 +861,14 @@ typedef SWIFT_ENUM_NAMED(NSInteger, AIBudsDeviceOperation, "DeviceOperation", op
   AIBudsDeviceOperationLeftButton2LongPress = 0x20,
 /// Right button 2 long press
   AIBudsDeviceOperationRightButton2LongPress = 0x21,
-/// Touch slide backward to forward
-  AIBudsDeviceOperationTouchSlideBackwardToForward = 0x22,
-/// Touch slide forward to backward
-  AIBudsDeviceOperationTouchSlideForwardToBackward = 0x23,
+/// Left touch slide backward to forward
+  AIBudsDeviceOperationLeftTouchSlideBackwardToForward = 0x22,
+/// Left touch slide forward to backward
+  AIBudsDeviceOperationLeftTouchSlideForwardToBackward = 0x23,
+/// Right touch slide backward to forward
+  AIBudsDeviceOperationRightTouchSlideBackwardToForward = 0x24,
+/// Right touch slide forward to backward
+  AIBudsDeviceOperationRightTouchSlideForwardToBackward = 0x25,
 };
 
 /// Device product category enumeration

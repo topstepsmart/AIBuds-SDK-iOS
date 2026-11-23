@@ -124,10 +124,14 @@
             return NSLocalizedString(@"LocKey.OperationLeftButton2LongPress", comment:@"Left Button 2 Long Press");
         case AIBudsDeviceOperationRightButton2LongPress:
             return NSLocalizedString(@"LocKey.OperationRightButton2LongPress", comment:@"Right Button 2 Long Press");
-        case AIBudsDeviceOperationTouchSlideBackwardToForward:
-            return NSLocalizedString(@"LocKey.OperationTouchSlideBackwardToForward", comment:@"Touch Slide Backward To Forward");
-        case AIBudsDeviceOperationTouchSlideForwardToBackward:
-            return NSLocalizedString(@"LocKey.OperationTouchSlideForwardToBackward", comment:@"Touch Slide Forward To Backward");
+        case AIBudsDeviceOperationLeftTouchSlideBackwardToForward:
+            return NSLocalizedString(@"LocKey.OperationLeftTouchSlideBackwardToForward", comment:@"Left Touch Slide Backward To Forward");
+        case AIBudsDeviceOperationLeftTouchSlideForwardToBackward:
+            return NSLocalizedString(@"LocKey.OperationLeftTouchSlideForwardToBackward", comment:@"Left Touch Slide Forward To Backward");
+        case AIBudsDeviceOperationRightTouchSlideBackwardToForward:
+            return NSLocalizedString(@"LocKey.OperationRightTouchSlideBackwardToForward", comment:@"Right Touch Slide Backward To Forward");
+        case AIBudsDeviceOperationRightTouchSlideForwardToBackward:
+            return NSLocalizedString(@"LocKey.OperationRightTouchSlideForwardToBackward", comment:@"Right Touch Slide Forward To Backward");
         default:
             return NSLocalizedString(@"LocKey.OperationUnknown", comment:@"Unknown");
     }
@@ -166,6 +170,8 @@
             return NSLocalizedString(@"LocKey.FunctionAudioRecordToggle", comment:@"Audio Record Toggle");
         case AIBudsDeviceFunctionLocalBluetoothToggle:
             return NSLocalizedString(@"LocKey.FunctionLocalBluetoothToggle", comment:@"Local / Bluetooth Toggle");
+        case AIBudsDeviceFunctionWhisperModeToggle:
+            return NSLocalizedString(@"LocKey.FunctionWhisperModeToggle", comment:@"Whisper Mode Toggle");
         default:
             return NSLocalizedString(@"LocKey.FunctionUnknown", comment:@"Unknown");
     }
