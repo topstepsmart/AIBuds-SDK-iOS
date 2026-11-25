@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.0.1-beta.21 build20261125001 (2026-11-25)
+
+- Fixed an issue where initiating a Bluetooth connection before the SDK finished loading stored devices could cause the connection callback to lose its peripheral reference, breaking subsequent service discovery and authentication.
+
 ## V1.0.1-beta.20 build20261123001 (2026-11-23)
 
 - Added support for right touch panel slide gestures on compatible ABMate devices.

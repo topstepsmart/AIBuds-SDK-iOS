@@ -1,8 +1,8 @@
 # RELEASES
 
-## V1.0.1-beta.20 (Build 20261123001)
+## V1.0.1-beta.21 (Build 20261125001)
 
-**Release date:** 2026-11-23
+**Release date:** 2026-11-25
 
 ### Features
 
@@ -44,6 +44,7 @@
 - Added support for right touch panel slide gestures on compatible ABMate devices.
 - Renamed the touch panel slide operations to `leftTouchSlideBackwardToForward` and `leftTouchSlideForwardToBackward` (previously `touchSlideBackwardToForward` and `touchSlideForwardToBackward`); existing integrations must update references to the new names.
 - Added a whisper mode toggle function that apps can assign to a device button or gesture on compatible devices.
+- Fixed an issue where initiating a Bluetooth connection before the SDK finished loading stored devices could cause the connection callback to lose its peripheral reference, breaking subsequent service discovery and authentication.
 - Improved SDK stability.
 
 ## V1.0.0 (Build 20260824001)

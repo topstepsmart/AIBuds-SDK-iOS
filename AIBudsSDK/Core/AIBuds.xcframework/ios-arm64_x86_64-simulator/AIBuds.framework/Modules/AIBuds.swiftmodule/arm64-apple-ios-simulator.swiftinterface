@@ -433,6 +433,7 @@ extension Foundation::NSNotification.Foundation::Name {
   @objc var isBusy: Swift::Bool { get }
   @objc static var supportedClasses: [Swift::AnyClass] { get }
   @objc weak var peripheral: CoreBluetooth::CBPeripheral? { get }
+  @objc func restorePeripheral(_ peripheral: CoreBluetooth::CBPeripheral?)
   @objc weak var delegate: (any AIBuds::DeviceDelegate)? { get set }
   @objc var connectContext: AIBudsFoundation::ConnectParams? { get set }
   @objc var defaultPresetEQs: [AIBudsFoundation::EQSettingModel]? { get }

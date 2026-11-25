@@ -1378,6 +1378,10 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSArray<Class>
 + (NSArray<Class> * _Nonnull)supportedClasses SWIFT_WARN_UNUSED_RESULT;
 /// Associated Bluetooth peripheral
 @property (nonatomic, readonly, weak) CBPeripheral * _Nullable peripheral;
+/// Restores a CBPeripheral reference that may have been lost due to device object replacement
+/// or deserialization. The restore is a best-effort bridge between an in-memory Device instance
+/// and the one looked up by UUID during a Core Bluetooth callback.
+- (void)restorePeripheral:(CBPeripheral * _Nullable)peripheral;
 /// The device delegate
 @property (nonatomic, weak) id <AIBudsDeviceDelegate> _Nullable delegate;
 /// The connect context
@@ -5475,6 +5479,10 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSArray<Class>
 + (NSArray<Class> * _Nonnull)supportedClasses SWIFT_WARN_UNUSED_RESULT;
 /// Associated Bluetooth peripheral
 @property (nonatomic, readonly, weak) CBPeripheral * _Nullable peripheral;
+/// Restores a CBPeripheral reference that may have been lost due to device object replacement
+/// or deserialization. The restore is a best-effort bridge between an in-memory Device instance
+/// and the one looked up by UUID during a Core Bluetooth callback.
+- (void)restorePeripheral:(CBPeripheral * _Nullable)peripheral;
 /// The device delegate
 @property (nonatomic, weak) id <AIBudsDeviceDelegate> _Nullable delegate;
 /// The connect context
