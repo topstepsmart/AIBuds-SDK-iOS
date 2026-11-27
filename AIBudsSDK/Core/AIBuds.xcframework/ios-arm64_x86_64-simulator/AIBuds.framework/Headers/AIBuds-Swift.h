@@ -2281,8 +2281,13 @@ SWIFT_PROTOCOL_NAMED("DeviceMediaFileImportAPI")
 /// </ul>
 ///
 - (void)importMediaFiles:(NSArray<AIBudsMediaFileInfoModel *> * _Nonnull)mediaFiles dataChunkHandler:(AIBudsMediaFileImportDataChunkHandler _Nullable)dataChunkHandler singleTransferStartingHandler:(AIBudsMediaFileImportSingleTransferStartingHandler _Nullable)singleTransferStartingHandler singleTransferCompletionHandler:(AIBudsMediaFileImportSingleTransferCompletionHandler _Nullable)singleTransferCompletionHandler transferSpeedHandler:(AIBudsMediaFileImportTransferSpeedHandler _Nullable)transferSpeedHandler transferBatchProgressHandler:(AIBudsMediaFileImportTransferBatchProgressHandler _Nullable)transferBatchProgressHandler videoStabilizationPhaseBeginHandler:(AIBudsVideoStabilizationPhaseBeginHandler _Nullable)videoStabilizationPhaseBeginHandler videoStabilizationSingleFileProgressHandler:(AIBudsVideoStabilizationProgressHandler _Nullable)videoStabilizationSingleFileProgressHandler videoStabilizationSingleFileCompletionHandler:(AIBudsVideoStabilizationSingleFileCompletionHandler _Nullable)videoStabilizationSingleFileCompletionHandler videoStabilizationBatchProgressHandler:(AIBudsVideoStabilizationBatchProgressHandler _Nullable)videoStabilizationBatchProgressHandler videoStabilizationPhaseFinishHandler:(AIBudsVideoStabilizationPhaseFinishHandler _Nullable)videoStabilizationPhaseFinishHandler completionHandler:(AIBudsMediaFileImportCompletionHandler _Nullable)completionHandler;
-/// Cancel media file import from the device or cancel active post-processing.
-/// \param completion A closure that is called when the operation completes.
+/// Cancel media file transfer from the device.
+/// Already downloaded files are retained and continue local processing, including
+/// video stabilization. Once device transfer is complete, cancellation is rejected
+/// with <code>SdkErrorCode.mediaFileImportCancellationNotAllowed</code>.
+/// The cancellation callback does not wait for local processing to finish.
+/// Use the media import completion handler to receive the final processed results.
+/// \param completion A closure called when device transfer cleanup completes or cancellation is rejected.
 /// <ul>
 ///   <li>
 ///     success: <code>true</code> if the operation was successful; otherwise <code>false</code>.
@@ -3741,6 +3746,12 @@ typedef SWIFT_ENUM_NAMED(NSInteger, AIBudsSdkErrorCode, "SdkErrorCode", open) {
   AIBudsSdkErrorCodeImportMediaFilesFailedDueToNetworkError = 6016,
 /// Fetch media files info failed due to allow local networking missing
   AIBudsSdkErrorCodeFetchMediaFilesInfoFailedDueToAllowLocalNetworkingMissing = 6017,
+/// Media file import failed during local file preparation or processing
+  AIBudsSdkErrorCodeMediaFileImportLocalFileError = 6018,
+/// Media file transfer canceled by the caller; downloaded files remain available
+  AIBudsSdkErrorCodeMediaFileImportCanceled = 6019,
+/// Device transfer has ended; cancellation is not allowed during local processing
+  AIBudsSdkErrorCodeMediaFileImportCancellationNotAllowed = 6020,
 /// Prompt script is invalid or empty
   AIBudsSdkErrorCodePromptScriptInvalidOrEmpty = 7001,
 /// Prompt script is sending
@@ -6382,8 +6393,13 @@ SWIFT_PROTOCOL_NAMED("DeviceMediaFileImportAPI")
 /// </ul>
 ///
 - (void)importMediaFiles:(NSArray<AIBudsMediaFileInfoModel *> * _Nonnull)mediaFiles dataChunkHandler:(AIBudsMediaFileImportDataChunkHandler _Nullable)dataChunkHandler singleTransferStartingHandler:(AIBudsMediaFileImportSingleTransferStartingHandler _Nullable)singleTransferStartingHandler singleTransferCompletionHandler:(AIBudsMediaFileImportSingleTransferCompletionHandler _Nullable)singleTransferCompletionHandler transferSpeedHandler:(AIBudsMediaFileImportTransferSpeedHandler _Nullable)transferSpeedHandler transferBatchProgressHandler:(AIBudsMediaFileImportTransferBatchProgressHandler _Nullable)transferBatchProgressHandler videoStabilizationPhaseBeginHandler:(AIBudsVideoStabilizationPhaseBeginHandler _Nullable)videoStabilizationPhaseBeginHandler videoStabilizationSingleFileProgressHandler:(AIBudsVideoStabilizationProgressHandler _Nullable)videoStabilizationSingleFileProgressHandler videoStabilizationSingleFileCompletionHandler:(AIBudsVideoStabilizationSingleFileCompletionHandler _Nullable)videoStabilizationSingleFileCompletionHandler videoStabilizationBatchProgressHandler:(AIBudsVideoStabilizationBatchProgressHandler _Nullable)videoStabilizationBatchProgressHandler videoStabilizationPhaseFinishHandler:(AIBudsVideoStabilizationPhaseFinishHandler _Nullable)videoStabilizationPhaseFinishHandler completionHandler:(AIBudsMediaFileImportCompletionHandler _Nullable)completionHandler;
-/// Cancel media file import from the device or cancel active post-processing.
-/// \param completion A closure that is called when the operation completes.
+/// Cancel media file transfer from the device.
+/// Already downloaded files are retained and continue local processing, including
+/// video stabilization. Once device transfer is complete, cancellation is rejected
+/// with <code>SdkErrorCode.mediaFileImportCancellationNotAllowed</code>.
+/// The cancellation callback does not wait for local processing to finish.
+/// Use the media import completion handler to receive the final processed results.
+/// \param completion A closure called when device transfer cleanup completes or cancellation is rejected.
 /// <ul>
 ///   <li>
 ///     success: <code>true</code> if the operation was successful; otherwise <code>false</code>.
@@ -7842,6 +7858,12 @@ typedef SWIFT_ENUM_NAMED(NSInteger, AIBudsSdkErrorCode, "SdkErrorCode", open) {
   AIBudsSdkErrorCodeImportMediaFilesFailedDueToNetworkError = 6016,
 /// Fetch media files info failed due to allow local networking missing
   AIBudsSdkErrorCodeFetchMediaFilesInfoFailedDueToAllowLocalNetworkingMissing = 6017,
+/// Media file import failed during local file preparation or processing
+  AIBudsSdkErrorCodeMediaFileImportLocalFileError = 6018,
+/// Media file transfer canceled by the caller; downloaded files remain available
+  AIBudsSdkErrorCodeMediaFileImportCanceled = 6019,
+/// Device transfer has ended; cancellation is not allowed during local processing
+  AIBudsSdkErrorCodeMediaFileImportCancellationNotAllowed = 6020,
 /// Prompt script is invalid or empty
   AIBudsSdkErrorCodePromptScriptInvalidOrEmpty = 7001,
 /// Prompt script is sending

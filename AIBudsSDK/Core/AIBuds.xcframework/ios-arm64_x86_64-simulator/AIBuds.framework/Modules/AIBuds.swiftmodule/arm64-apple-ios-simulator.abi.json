@@ -4946,6 +4946,132 @@
           },
           {
             "kind": "Var",
+            "name": "mediaFileImportLocalFileError",
+            "printedName": "mediaFileImportLocalFileError",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(AIBuds.SdkErrorCode.Type) -> AIBuds.SdkErrorCode",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SdkErrorCode",
+                    "printedName": "AIBuds.SdkErrorCode",
+                    "usr": "c:@M@AIBuds@E@AIBudsSdkErrorCode"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "AIBuds.SdkErrorCode.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SdkErrorCode",
+                        "printedName": "AIBuds.SdkErrorCode",
+                        "usr": "c:@M@AIBuds@E@AIBudsSdkErrorCode"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@AIBuds@E@AIBudsSdkErrorCode@AIBudsSdkErrorCodeMediaFileImportLocalFileError",
+            "mangledName": "$s6AIBuds12SdkErrorCodeO020mediaFileImportLocalfC0yA2CmF",
+            "moduleName": "AIBuds",
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "fixedbinaryorder": 50
+          },
+          {
+            "kind": "Var",
+            "name": "mediaFileImportCanceled",
+            "printedName": "mediaFileImportCanceled",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(AIBuds.SdkErrorCode.Type) -> AIBuds.SdkErrorCode",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SdkErrorCode",
+                    "printedName": "AIBuds.SdkErrorCode",
+                    "usr": "c:@M@AIBuds@E@AIBudsSdkErrorCode"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "AIBuds.SdkErrorCode.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SdkErrorCode",
+                        "printedName": "AIBuds.SdkErrorCode",
+                        "usr": "c:@M@AIBuds@E@AIBudsSdkErrorCode"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@AIBuds@E@AIBudsSdkErrorCode@AIBudsSdkErrorCodeMediaFileImportCanceled",
+            "mangledName": "$s6AIBuds12SdkErrorCodeO23mediaFileImportCanceledyA2CmF",
+            "moduleName": "AIBuds",
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "fixedbinaryorder": 51
+          },
+          {
+            "kind": "Var",
+            "name": "mediaFileImportCancellationNotAllowed",
+            "printedName": "mediaFileImportCancellationNotAllowed",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(AIBuds.SdkErrorCode.Type) -> AIBuds.SdkErrorCode",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SdkErrorCode",
+                    "printedName": "AIBuds.SdkErrorCode",
+                    "usr": "c:@M@AIBuds@E@AIBudsSdkErrorCode"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "AIBuds.SdkErrorCode.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SdkErrorCode",
+                        "printedName": "AIBuds.SdkErrorCode",
+                        "usr": "c:@M@AIBuds@E@AIBudsSdkErrorCode"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@AIBuds@E@AIBudsSdkErrorCode@AIBudsSdkErrorCodeMediaFileImportCancellationNotAllowed",
+            "mangledName": "$s6AIBuds12SdkErrorCodeO37mediaFileImportCancellationNotAllowedyA2CmF",
+            "moduleName": "AIBuds",
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "fixedbinaryorder": 52
+          },
+          {
+            "kind": "Var",
             "name": "promptScriptInvalidOrEmpty",
             "printedName": "promptScriptInvalidOrEmpty",
             "children": [
@@ -4984,7 +5110,7 @@
               "RawDocComment",
               "ObjC"
             ],
-            "fixedbinaryorder": 50
+            "fixedbinaryorder": 53
           },
           {
             "kind": "Var",
@@ -5026,7 +5152,7 @@
               "RawDocComment",
               "ObjC"
             ],
-            "fixedbinaryorder": 51
+            "fixedbinaryorder": 54
           },
           {
             "kind": "Var",
@@ -5068,7 +5194,7 @@
               "RawDocComment",
               "ObjC"
             ],
-            "fixedbinaryorder": 52
+            "fixedbinaryorder": 55
           },
           {
             "kind": "Var",
@@ -5110,7 +5236,7 @@
               "RawDocComment",
               "ObjC"
             ],
-            "fixedbinaryorder": 53
+            "fixedbinaryorder": 56
           },
           {
             "kind": "Constructor",
@@ -37471,28 +37597,49 @@
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBuds\/Defines(定义)\/SDKError(错误)\/Errors.swift",
       "kind": "IntegerLiteral",
-      "offset": 6819,
+      "offset": 6853,
+      "length": 4,
+      "value": "6018"
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBuds\/Defines(定义)\/SDKError(错误)\/Errors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6980,
+      "length": 4,
+      "value": "6019"
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBuds\/Defines(定义)\/SDKError(错误)\/Errors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7122,
+      "length": 4,
+      "value": "6020"
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBuds\/Defines(定义)\/SDKError(错误)\/Errors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7212,
       "length": 4,
       "value": "7001"
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBuds\/Defines(定义)\/SDKError(错误)\/Errors.swift",
       "kind": "IntegerLiteral",
-      "offset": 6895,
+      "offset": 7288,
       "length": 4,
       "value": "7002"
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBuds\/Defines(定义)\/SDKError(错误)\/Errors.swift",
       "kind": "IntegerLiteral",
-      "offset": 6979,
+      "offset": 7372,
       "length": 4,
       "value": "7003"
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBuds\/Defines(定义)\/SDKError(错误)\/Errors.swift",
       "kind": "IntegerLiteral",
-      "offset": 7107,
+      "offset": 7500,
       "length": 4,
       "value": "7004"
     },
@@ -38264,21 +38411,21 @@
       "kind": "StringLiteral",
       "offset": 257,
       "length": 15,
-      "value": "\"1.0.1-beta.21\""
+      "value": "\"1.0.1-beta.22\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 388,
       "length": 13,
-      "value": "\"20261125001\""
+      "value": "\"20261127001\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 503,
       "length": 12,
-      "value": "\"2026-11-25\""
+      "value": "\"2026-11-27\""
     }
   ]
 }

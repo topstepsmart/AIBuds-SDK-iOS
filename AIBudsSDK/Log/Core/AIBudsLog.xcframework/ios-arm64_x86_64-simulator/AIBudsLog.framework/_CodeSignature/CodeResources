@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		PSxZ77vs33lN+AyVnD5ptzvVJGc=
+		WJB8qjm1ZqQy1XrIB7h0XkauaCA=
 		</data>
 		<key>Modules/AIBudsLog.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		NRnQUJ7SW43kdbuD6FIlVBDLoK4=
+		8L/lgW3QDKU33woHljqq41sRfU4=
 		</data>
 		<key>Modules/AIBudsLog.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>Modules/AIBudsLog.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		NRnQUJ7SW43kdbuD6FIlVBDLoK4=
+		8L/lgW3QDKU33woHljqq41sRfU4=
 		</data>
 		<key>Modules/AIBudsLog.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -73,7 +73,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UpCfwtODjBHaryF9qbynK6UthvQg0hDmREfyCQ2Vnkk=
+			181u5p+yQs7xZa+rICfuE3Be1K93+tVcUbYpnZ3z2Gs=
 			</data>
 		</dict>
 		<key>Modules/AIBudsLog.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -101,7 +101,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UpCfwtODjBHaryF9qbynK6UthvQg0hDmREfyCQ2Vnkk=
+			181u5p+yQs7xZa+rICfuE3Be1K93+tVcUbYpnZ3z2Gs=
 			</data>
 		</dict>
 		<key>Modules/AIBudsLog.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>

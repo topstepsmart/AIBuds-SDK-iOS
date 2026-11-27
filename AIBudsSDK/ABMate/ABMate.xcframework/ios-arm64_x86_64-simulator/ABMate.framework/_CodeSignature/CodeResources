@@ -6,43 +6,43 @@
 	<dict>
 		<key>Headers/ABMate-Swift.h</key>
 		<data>
-		zhoBb114uaBXlLUV2/c/vHbAXtI=
+		Lp7RS+pPvI2HFbDNBcRf8ryoaUI=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		ecwI17TwlXuIfkGj2ehEq3riFuQ=
+		wLAvB2zB9azvpLI5AsNsNg77Ga0=
 		</data>
 		<key>Modules/ABMate.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		t8VJSZKaMa+LiCZY5F5E5j7TFg8=
+		aC2v0yChjFBwJGCvnMc9PUhsnzI=
 		</data>
 		<key>Modules/ABMate.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		7SjoPwTN9v3HWPjFG9ackL9aw3E=
+		9EmNtIChl9hHmgpNx/ytBZ7vptc=
 		</data>
 		<key>Modules/ABMate.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		10anogA9FGgcVfOX5G2r0eWbcl8=
+		WxPRPv/kFgbaA8Ex2c81aKEXo6c=
 		</data>
 		<key>Modules/ABMate.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		4Nf5wOgwCOg+M4soimIIZEHr8Jg=
+		SMlfh3hz7lnw7yH1/QIO0Gpmix4=
 		</data>
 		<key>Modules/ABMate.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		t8VJSZKaMa+LiCZY5F5E5j7TFg8=
+		aC2v0yChjFBwJGCvnMc9PUhsnzI=
 		</data>
 		<key>Modules/ABMate.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		S8obYtyOuV+oUJFjYIOrult2YSk=
+		MvX/mDjk0vQvNpN2Rp6MG8LkqJ4=
 		</data>
 		<key>Modules/ABMate.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		L85XuGoioCsyhI1CLLsBBmj+K2E=
+		Tl3skWikl+RQcoYMZy2lqXz76OU=
 		</data>
 		<key>Modules/ABMate.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		sfYY/GUQhTKPbeOox1XaGkZujEI=
+		avaoU0U37AXT4M+ckdFySotqFdI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -55,63 +55,63 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			aDhRtk0a9c1p8Y7JMqOHchc1/vyWXGLcZcXSVw+mK0o=
+			HWYERNe1zurZRCv7jwaTQZbaBdSbHlxIsFbBxNUdVjY=
 			</data>
 		</dict>
 		<key>Modules/ABMate.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+iUYCou2ZNKsRgWnSqLGfVNj3Udr5Fk+Y1RlQRLKbLg=
+			7vwkJ7AE3EpOkfk1dwNwgz0o8pDMgYTVxFcNrgxHcic=
 			</data>
 		</dict>
 		<key>Modules/ABMate.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ir4O5KE87Yd8gY94MseYUyQqWD+JId/fDb+fWM3fuxk=
+			Nrjxsk/HI50U6Vyx+esJye86S+hGc557VrFCLe7xjlQ=
 			</data>
 		</dict>
 		<key>Modules/ABMate.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Uv6TavuoqVOOhraYILEZasgp4JfHYGjgvDc7BDhWTZ0=
+			bH9LhLGXjAP8vXmmlDWGyjEBKiJihvcqOLlBDjuGyxg=
 			</data>
 		</dict>
 		<key>Modules/ABMate.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kVlWbFSjc7WlW/0o488IF0YKGLj8fHA563sUULrRBjg=
+			TRbWKzDB54FdsDkoITsctBooFI6XVHy/zewelQralVM=
 			</data>
 		</dict>
 		<key>Modules/ABMate.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+iUYCou2ZNKsRgWnSqLGfVNj3Udr5Fk+Y1RlQRLKbLg=
+			7vwkJ7AE3EpOkfk1dwNwgz0o8pDMgYTVxFcNrgxHcic=
 			</data>
 		</dict>
 		<key>Modules/ABMate.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			utHkxbMu1rBgozdFtw+crZAj5e046rz7YZRHaOZPTXw=
+			hTLvszjwDZWgH7LRnKRb9FkL/d/18he5kKo1HfAMnTw=
 			</data>
 		</dict>
 		<key>Modules/ABMate.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1+iEXisrqbgu6EJyzfzdtY7pE41yOl4DM8i0+DdoDsI=
+			m8C4rCtqNZ4Bv6/00PXdZcjkD6K6W6wwSSmvJliGJoE=
 			</data>
 		</dict>
 		<key>Modules/ABMate.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BlDx4GsdXkANisCUaa5eaUOZpq94VkzNq+IVj9SjVg8=
+			e2Wdu0xKP3ZfWSeY7dtaRt4xGh9LKBvkmvQ6J7oU5Lc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
