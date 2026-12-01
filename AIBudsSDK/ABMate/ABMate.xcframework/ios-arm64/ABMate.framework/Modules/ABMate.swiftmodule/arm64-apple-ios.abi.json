@@ -12117,21 +12117,21 @@
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/ABMate\/CommManager\/PayloadHandler\/DeviceInfo(设备信息)\/DeviceHardwareConfigurationPayloadHandler.swift",
       "kind": "IntegerLiteral",
-      "offset": 904,
+      "offset": 983,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/ABMate\/CommManager\/PayloadHandler\/DeviceInfo(设备信息)\/DeviceHardwareConfigurationPayloadHandler.swift",
       "kind": "IntegerLiteral",
-      "offset": 932,
+      "offset": 1011,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/ABMate\/CommManager\/PayloadHandler\/DeviceInfo(设备信息)\/DeviceHardwareConfigurationPayloadHandler.swift",
       "kind": "IntegerLiteral",
-      "offset": 969,
+      "offset": 1048,
       "length": 1,
       "value": "2"
     },
@@ -15381,21 +15381,21 @@
       "kind": "StringLiteral",
       "offset": 257,
       "length": 15,
-      "value": "\"1.0.1-beta.22\""
+      "value": "\"1.0.1-beta.23\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 388,
       "length": 13,
-      "value": "\"20261127001\""
+      "value": "\"20261201001\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 503,
       "length": 12,
-      "value": "\"2026-11-27\""
+      "value": "\"2026-12-01\""
     }
   ]
 }

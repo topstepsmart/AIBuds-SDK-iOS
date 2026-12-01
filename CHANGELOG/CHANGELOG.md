@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## V1.0.1-beta.23 build20261201001 (2026-12-01)
+
+- Apps can now check whether an ABMate device has a camera without onboard storage, in which case photos must be captured instantly and streamed as JPEG instead of being saved on the device.
+- Apps can now check whether an ABMate device uses dual-microphone directional pickup, where calls and AI conversations work only when the user is wearing the glasses.
+
 ## V1.0.1-beta.22 build20261127001 (2026-11-27)
 
 - Canceling an ABMate media import now stops further downloads but keeps downloaded files and lets video stabilization finish. Once device transfer is complete, the remaining local processing cannot be canceled.

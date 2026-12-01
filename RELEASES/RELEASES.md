@@ -1,8 +1,8 @@
 # RELEASES
 
-## V1.0.1-beta.22 (Build 20261127001)
+## V1.0.1-beta.23 (Build 20261201001)
 
-**Release date:** 2026-11-27
+**Release date:** 2026-12-01
 
 ### Features
 
@@ -46,6 +46,8 @@
 - Added a whisper mode toggle function that apps can assign to a device button or gesture on compatible devices.
 - Fixed an issue where initiating a Bluetooth connection before the SDK finished loading stored devices could cause the connection callback to lose its peripheral reference, breaking subsequent service discovery and authentication.
 - Canceling an ABMate media import now stops further downloads but keeps downloaded files and lets video stabilization finish. Once device transfer is complete, the remaining local processing cannot be canceled.
+- Added hardware configuration information that indicates whether a device has a camera without onboard storage, so apps can use instant photo capture and JPEG streaming instead.
+- Added hardware configuration information that indicates whether a device uses dual-microphone directional pickup, which requires users to wear the glasses for calls and AI conversations.
 - Improved SDK stability.
 
 ## V1.0.0 (Build 20260824001)

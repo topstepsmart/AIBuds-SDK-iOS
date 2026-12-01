@@ -5182,6 +5182,100 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "hasCameraWithoutStorage",
+            "printedName": "hasCameraWithoutStorage",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsDeviceHardwareConfiguration(py)hasCameraWithoutStorage",
+            "mangledName": "$s16AIBudsFoundation27DeviceHardwareConfigurationC23hasCameraWithoutStorageSbvp",
+            "moduleName": "AIBudsFoundation",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsDeviceHardwareConfiguration(im)hasCameraWithoutStorage",
+                "mangledName": "$s16AIBudsFoundation27DeviceHardwareConfigurationC23hasCameraWithoutStorageSbvg",
+                "moduleName": "AIBudsFoundation",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "usesDualMicrophoneDirectionalPickup",
+            "printedName": "usesDualMicrophoneDirectionalPickup",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsDeviceHardwareConfiguration(py)usesDualMicrophoneDirectionalPickup",
+            "mangledName": "$s16AIBudsFoundation27DeviceHardwareConfigurationC35usesDualMicrophoneDirectionalPickupSbvp",
+            "moduleName": "AIBudsFoundation",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsDeviceHardwareConfiguration(im)usesDualMicrophoneDirectionalPickup",
+                "mangledName": "$s16AIBudsFoundation27DeviceHardwareConfigurationC35usesDualMicrophoneDirectionalPickupSbvg",
+                "moduleName": "AIBudsFoundation",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(normalizedBitField:)",
@@ -75038,21 +75132,21 @@
       "kind": "StringLiteral",
       "offset": 257,
       "length": 15,
-      "value": "\"1.0.1-beta.22\""
+      "value": "\"1.0.1-beta.23\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 388,
       "length": 13,
-      "value": "\"20261127001\""
+      "value": "\"20261201001\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 503,
       "length": 12,
-      "value": "\"2026-11-27\""
+      "value": "\"2026-12-01\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/Battery(电量)\/BatteryInfoModel.swift",
@@ -75679,113 +75773,183 @@
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
+      "kind": "IntegerLiteral",
+      "offset": 642,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
+      "kind": "IntegerLiteral",
+      "offset": 697,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 2079,
+      "offset": 2793,
       "length": 114,
       "value": "\"[DeviceHardwareConfiguration] onDeviceVoiceAssistantGuidanceRequired=\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 2190,
+      "offset": 2904,
       "length": 1,
       "value": "\", \""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 2208,
+      "offset": 2922,
       "length": 31,
       "value": "\"touchInput=\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 2236,
+      "offset": 2950,
       "length": 1,
       "value": "\", \""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 2254,
+      "offset": 2968,
       "length": 49,
       "value": "\"physicalButtonInput=\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 2300,
+      "offset": 3014,
       "length": 1,
       "value": "\", \""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 2318,
-      "length": 75,
+      "offset": 3032,
+      "length": 77,
       "value": "\"mediaOperationsWhileChargingAllowed=\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 2392,
+      "offset": 3106,
+      "length": 1,
+      "value": "\", \""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
+      "kind": "StringLiteral",
+      "offset": 3124,
+      "length": 51,
+      "value": "\"cameraWithoutStorage=\""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
+      "kind": "StringLiteral",
+      "offset": 3172,
+      "length": 1,
+      "value": "\", \""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
+      "kind": "StringLiteral",
+      "offset": 3190,
+      "length": 72,
+      "value": "\"dualMicrophoneDirectionalPickup=\""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
+      "kind": "StringLiteral",
+      "offset": 3261,
       "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 2553,
+      "offset": 3422,
       "length": 115,
       "value": "\"[设备硬件配置] 需要离线语音助手指引=\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 2665,
+      "offset": 3534,
       "length": 1,
       "value": "\", \""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 2683,
+      "offset": 3552,
       "length": 51,
       "value": "\"触控输入=\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 2731,
+      "offset": 3600,
       "length": 1,
       "value": "\", \""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 2749,
+      "offset": 3618,
       "length": 66,
       "value": "\"实体按键输入=\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 2812,
+      "offset": 3681,
       "length": 1,
       "value": "\", \""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 2830,
-      "length": 103,
+      "offset": 3699,
+      "length": 105,
       "value": "\"允许充电时录音、录像和文件传输=\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 2932,
+      "offset": 3801,
+      "length": 1,
+      "value": "\", \""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
+      "kind": "StringLiteral",
+      "offset": 3819,
+      "length": 106,
+      "value": "\"摄像头无存储（使用即时拍照和 JPEG 串流）=\""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
+      "kind": "StringLiteral",
+      "offset": 3922,
+      "length": 1,
+      "value": "\", \""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
+      "kind": "StringLiteral",
+      "offset": 3940,
+      "length": 123,
+      "value": "\"双麦克风定向拾音（需佩戴眼镜通话和 AI 对话）=\""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceHardwareConfiguration.swift",
+      "kind": "StringLiteral",
+      "offset": 4062,
       "length": 1,
       "value": "\"\""
     },

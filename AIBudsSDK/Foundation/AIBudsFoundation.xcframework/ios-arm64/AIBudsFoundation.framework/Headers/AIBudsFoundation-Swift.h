@@ -756,6 +756,12 @@ SWIFT_CLASS_NAMED("DeviceHardwareConfiguration")
 /// Whether audio recording, video recording, and file transfers are allowed while charging.
 /// Returns <code>false</code> when the device does not report this flag.
 @property (nonatomic, readonly) BOOL allowsMediaOperationsWhileCharging;
+/// Whether the device has a camera but no storage, so instant photo capture and JPEG streaming must be used.
+/// Returns <code>false</code> when the device does not report this flag.
+@property (nonatomic, readonly) BOOL hasCameraWithoutStorage;
+/// Whether the device uses dual-microphone directional pickup, which requires the user to wear the
+/// glasses for calls and AI conversations. Returns <code>false</code> when the device does not report this flag.
+@property (nonatomic, readonly) BOOL usesDualMicrophoneDirectionalPickup;
 /// A readable English summary of the hardware configuration.
 @property (nonatomic, readonly, copy) NSString * _Nonnull description;
 /// A readable Chinese summary of the hardware configuration for debugging.

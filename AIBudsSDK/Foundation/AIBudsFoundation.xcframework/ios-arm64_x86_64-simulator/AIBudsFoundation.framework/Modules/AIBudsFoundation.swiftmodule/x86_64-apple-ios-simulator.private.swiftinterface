@@ -173,6 +173,12 @@ import _SwiftConcurrencyShims
   @objc final public var allowsMediaOperationsWhileCharging: Swift::Bool {
     @objc get
   }
+  @objc final public var hasCameraWithoutStorage: Swift::Bool {
+    @objc get
+  }
+  @objc final public var usesDualMicrophoneDirectionalPickup: Swift::Bool {
+    @objc get
+  }
   @_spi(AIBudsInternal) @nonobjc public init(normalizedBitField: Foundation::Data)
   @objc override final public var description: Swift::String {
     @objc get
