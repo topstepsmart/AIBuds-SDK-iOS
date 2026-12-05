@@ -1,6 +1,6 @@
 # RELEASES
 
-## V1.0.1-beta.24 (Build 20261205001)
+## V1.0.1-beta.25 (Build 20261205002)
 
 **Release date:** 2026-12-05
 
@@ -49,6 +49,7 @@
 - Added hardware configuration information that indicates whether a device has a camera without onboard storage, so apps can use instant photo capture and JPEG streaming instead.
 - Added hardware configuration information that indicates whether a device uses dual-microphone directional pickup, which requires users to wear the glasses for calls and AI conversations.
 - Fixed a crash when receiving JPEG live streams from compatible ABMate devices, including streams with audio.
+- Added support for receiving video recordings from compatible ABMate devices without onboard storage, including decoded images and audio, timestamps, and recording status.
 - Improved SDK stability.
 
 ## V1.0.0 (Build 20260824001)

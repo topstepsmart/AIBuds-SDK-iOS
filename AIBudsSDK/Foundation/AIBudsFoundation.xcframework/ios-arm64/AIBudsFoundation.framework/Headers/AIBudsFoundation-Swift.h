@@ -346,6 +346,7 @@ extern "C" {
 #if __has_warning("-Watimport-in-framework-header")
 #pragma clang diagnostic ignored "-Watimport-in-framework-header"
 #endif
+@import CoreGraphics;
 @import Foundation;
 @import ObjectiveC;
 #endif
@@ -1772,6 +1773,50 @@ SWIFT_CLASS_NAMED("VideoRecordDirectionInfoModel")
 /// Current video record direction
 @property (nonatomic, readonly) enum AIBudsVideoRecordDirection currentDirection;
 @property (nonatomic, readonly, copy) NSString * _Nonnull description;
+- (nonnull instancetype)init SWIFT_UNAVAILABLE;
++ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+@end
+
+/// Payload type in a storage-less device’s ordinary recording stream (not live streaming).
+typedef SWIFT_ENUM_NAMED(NSInteger, AIBudsVideoRecordingPacketKind, "VideoRecordingPacketKind", open) {
+  AIBudsVideoRecordingPacketKindJpeg = 0,
+  AIBudsVideoRecordingPacketKindOpus = 1,
+/// Decoder configuration, including channel count, input rate, gain and pre-skip.
+  AIBudsVideoRecordingPacketKindOpusHead = 2,
+  AIBudsVideoRecordingPacketKindOpusTags = 3,
+};
+
+@class NSError;
+/// An immutable media packet. All device times are relative to this recording session.
+SWIFT_CLASS_NAMED("VideoRecordingStreamPacket")
+@interface AIBudsVideoRecordingStreamPacket : NSObject
+@property (nonatomic, readonly, copy) NSString * _Nonnull sessionIdentifier;
+@property (nonatomic, readonly) enum AIBudsVideoRecordingPacketKind kind;
+/// Original encoded payload; retained even when decoding fails.
+@property (nonatomic, readonly, copy) NSData * _Nonnull data;
+/// Fully decoded JPEG pixels. Use UIImage(cgImage:) for UIKit display.
+@property (nonatomic, readonly) CGImageRef _Nullable decodedImage;
+/// Decoded Opus, interleaved signed 16-bit little-endian PCM. nil for non-audio/failure.
+/// Includes decoder pre-roll and final padding; use timing to trim when saving.
+@property (nonatomic, readonly, copy) NSData * _Nullable decodedPCMAudioData;
+/// PCM rate (16000 Hz) and channel count from OpusHead, or 0 when no PCM exists.
+@property (nonatomic, readonly) NSInteger pcmSampleRate;
+@property (nonatomic, readonly) NSInteger pcmChannelCount;
+/// Error for this payload. Original bytes and device timing remain available.
+@property (nonatomic, readonly, strong) NSError * _Nullable decodingError;
+/// Capture time for JPEG; start time for Opus, in seconds after applying pre-skip.
+/// May be negative during decoder pre-roll. nil means unknown (including bare JPEG).
+@property (nonatomic, readonly, strong) NSNumber * _Nullable presentationTime;
+/// Original completing page granule, nil for unknown (-1), headers or bare JPEG.
+/// Audio granules describe the END of the last completed packet on the page.
+@property (nonatomic, readonly, strong) NSNumber * _Nullable pageGranulePosition;
+/// 1000 for JPEG; 48000 for Opus, irrespective of OpusHead’s input sample rate.
+@property (nonatomic, readonly) NSInteger timeScale;
+/// Nominal decoded Opus packet duration in samples at 48 kHz; nil for other kinds.
+@property (nonatomic, readonly, strong) NSNumber * _Nullable durationSamples;
+/// Ogg EOS flag, useful for applying final audio trimming using the page granule.
+@property (nonatomic, readonly) BOOL isEndOfStreamPage;
+- (nonnull instancetype)initWithSessionIdentifier:(NSString * _Nonnull)sessionIdentifier kind:(enum AIBudsVideoRecordingPacketKind)kind data:(NSData * _Nonnull)data presentationTime:(NSNumber * _Nullable)presentationTime pageGranulePosition:(NSNumber * _Nullable)pageGranulePosition timeScale:(NSInteger)timeScale durationSamples:(NSNumber * _Nullable)durationSamples isEndOfStreamPage:(BOOL)isEndOfStreamPage decodedImage:(CGImageRef _Nullable)decodedImage decodedPCMAudioData:(NSData * _Nullable)decodedPCMAudioData pcmSampleRate:(NSInteger)pcmSampleRate pcmChannelCount:(NSInteger)pcmChannelCount decodingError:(NSError * _Nullable)decodingError OBJC_DESIGNATED_INITIALIZER;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
 @end

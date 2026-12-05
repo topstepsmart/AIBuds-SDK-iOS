@@ -5,7 +5,9 @@
 import AIBuds
 import AIBudsFoundation
 import CoreBluetooth
+import CoreGraphics
 import Foundation
+import ImageIO
 import Swift
 import UIKit
 import _Concurrency

@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.0.1-beta.25 build20261205002 (2026-12-05)
+
+- Added callbacks for video recordings streamed from compatible ABMate devices without onboard storage, providing original media, decoded images and audio, timestamps, and recording status.
+
 ## V1.0.1-beta.24 build20261205001 (2026-12-05)
 
 - Fixed a crash when receiving JPEG live streams from compatible ABMate devices, including streams with audio.

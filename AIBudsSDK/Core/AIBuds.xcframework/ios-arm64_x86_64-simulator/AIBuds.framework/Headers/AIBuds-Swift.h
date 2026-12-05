@@ -1427,6 +1427,7 @@ SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsRemoteShutterEvent)
 SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsHotspotState)
 SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsOpusAudioDataPurpose)
 SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsAIChatSessionEvent)
+@class AIBudsVideoRecordingStreamPacket;
 SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsWorkState)
 SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsCallStatus)
 @class AIBudsVolumesInfoModel;
@@ -1649,6 +1650,20 @@ SWIFT_PROTOCOL_NAMED("DeviceDelegate")
 /// \param error the error info if failed, otherwise nil
 ///
 - (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didReceivePhotoDataForSceneRecognition:(NSData * _Nullable)photoData enhancedPhotoData:(NSData * _Nullable)enhancedPhotoData error:(NSError * _Nullable)error;
+/// Ordinary recording started delivering media over BLE (not command acknowledgement).
+/// Only emitted for streamed recordings, not recordings saved on device storage.
+/// All recording-stream callbacks run in order on a per-device background serial queue.
+/// Register before requesting recording; device-button recordings are also supported.
+- (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didStartVideoRecordingStream:(NSString * _Nonnull)sessionIdentifier;
+/// Original JPEG/Opus payload plus decoded CGImage/PCM, or Opus decoder header.
+/// Includes device timing and per-packet decoding errors; raw bytes are always retained.
+/// Copy/enqueue work promptly; do not block this callback with encoding or UI work.
+- (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didReceiveVideoRecordingStreamPacket:(AIBudsVideoRecordingStreamPacket * _Nonnull)packet;
+/// Emitted once, after the last packet. nil error means a clean EOS (Ogg) or
+/// a drained bare-JPEG stop. Disconnect, missing EOS and replacement are errors.
+/// NSError domain is ABMateVideoRecordingStream; codes: 1 disconnect, 2 missing
+/// EOS/timeout, 3 replaced session, 4 invalid format, 5 discontinuous media, 6 decode failure. Partial media may be retained.
+- (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didFinishVideoRecordingStream:(NSString * _Nonnull)sessionIdentifier error:(NSError * _Nullable)error;
 /// Callback when an instant photo has been pushed by the device
 /// This is used for storage-less glasses that push a captured photo directly
 /// to the App over BLE for the user’s photo album.
@@ -3351,6 +3366,20 @@ SWIFT_PROTOCOL_NAMED("SDKDelegate")
 /// \param error the error info if failed, otherwise nil
 ///
 - (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didReceivePhotoDataForSceneRecognition:(NSData * _Nullable)photoData enhancedPhotoData:(NSData * _Nullable)enhancedPhotoData error:(NSError * _Nullable)error;
+/// Ordinary recording started delivering media over BLE (not command acknowledgement).
+/// Only emitted for streamed recordings, not recordings saved on device storage.
+/// All recording-stream callbacks run in order on a per-device background serial queue.
+/// Register before requesting recording; device-button recordings are also supported.
+- (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didStartVideoRecordingStream:(NSString * _Nonnull)sessionIdentifier;
+/// Original JPEG/Opus payload plus decoded CGImage/PCM, or Opus decoder header.
+/// Includes device timing and per-packet decoding errors; raw bytes are always retained.
+/// Copy/enqueue work promptly; do not block this callback with encoding or UI work.
+- (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didReceiveVideoRecordingStreamPacket:(AIBudsVideoRecordingStreamPacket * _Nonnull)packet;
+/// Emitted once, after the last packet. nil error means a clean EOS (Ogg) or
+/// a drained bare-JPEG stop. Disconnect, missing EOS and replacement are errors.
+/// NSError domain is ABMateVideoRecordingStream; codes: 1 disconnect, 2 missing
+/// EOS/timeout, 3 replaced session, 4 invalid format, 5 discontinuous media, 6 decode failure. Partial media may be retained.
+- (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didFinishVideoRecordingStream:(NSString * _Nonnull)sessionIdentifier error:(NSError * _Nullable)error;
 /// Callback when an instant photo has been pushed by the device
 /// This is used for storage-less glasses that push a captured photo directly
 /// to the App over BLE for the user’s photo album.
@@ -5539,6 +5568,7 @@ SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsRemoteShutterEvent)
 SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsHotspotState)
 SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsOpusAudioDataPurpose)
 SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsAIChatSessionEvent)
+@class AIBudsVideoRecordingStreamPacket;
 SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsWorkState)
 SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsCallStatus)
 @class AIBudsVolumesInfoModel;
@@ -5761,6 +5791,20 @@ SWIFT_PROTOCOL_NAMED("DeviceDelegate")
 /// \param error the error info if failed, otherwise nil
 ///
 - (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didReceivePhotoDataForSceneRecognition:(NSData * _Nullable)photoData enhancedPhotoData:(NSData * _Nullable)enhancedPhotoData error:(NSError * _Nullable)error;
+/// Ordinary recording started delivering media over BLE (not command acknowledgement).
+/// Only emitted for streamed recordings, not recordings saved on device storage.
+/// All recording-stream callbacks run in order on a per-device background serial queue.
+/// Register before requesting recording; device-button recordings are also supported.
+- (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didStartVideoRecordingStream:(NSString * _Nonnull)sessionIdentifier;
+/// Original JPEG/Opus payload plus decoded CGImage/PCM, or Opus decoder header.
+/// Includes device timing and per-packet decoding errors; raw bytes are always retained.
+/// Copy/enqueue work promptly; do not block this callback with encoding or UI work.
+- (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didReceiveVideoRecordingStreamPacket:(AIBudsVideoRecordingStreamPacket * _Nonnull)packet;
+/// Emitted once, after the last packet. nil error means a clean EOS (Ogg) or
+/// a drained bare-JPEG stop. Disconnect, missing EOS and replacement are errors.
+/// NSError domain is ABMateVideoRecordingStream; codes: 1 disconnect, 2 missing
+/// EOS/timeout, 3 replaced session, 4 invalid format, 5 discontinuous media, 6 decode failure. Partial media may be retained.
+- (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didFinishVideoRecordingStream:(NSString * _Nonnull)sessionIdentifier error:(NSError * _Nullable)error;
 /// Callback when an instant photo has been pushed by the device
 /// This is used for storage-less glasses that push a captured photo directly
 /// to the App over BLE for the user’s photo album.
@@ -7463,6 +7507,20 @@ SWIFT_PROTOCOL_NAMED("SDKDelegate")
 /// \param error the error info if failed, otherwise nil
 ///
 - (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didReceivePhotoDataForSceneRecognition:(NSData * _Nullable)photoData enhancedPhotoData:(NSData * _Nullable)enhancedPhotoData error:(NSError * _Nullable)error;
+/// Ordinary recording started delivering media over BLE (not command acknowledgement).
+/// Only emitted for streamed recordings, not recordings saved on device storage.
+/// All recording-stream callbacks run in order on a per-device background serial queue.
+/// Register before requesting recording; device-button recordings are also supported.
+- (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didStartVideoRecordingStream:(NSString * _Nonnull)sessionIdentifier;
+/// Original JPEG/Opus payload plus decoded CGImage/PCM, or Opus decoder header.
+/// Includes device timing and per-packet decoding errors; raw bytes are always retained.
+/// Copy/enqueue work promptly; do not block this callback with encoding or UI work.
+- (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didReceiveVideoRecordingStreamPacket:(AIBudsVideoRecordingStreamPacket * _Nonnull)packet;
+/// Emitted once, after the last packet. nil error means a clean EOS (Ogg) or
+/// a drained bare-JPEG stop. Disconnect, missing EOS and replacement are errors.
+/// NSError domain is ABMateVideoRecordingStream; codes: 1 disconnect, 2 missing
+/// EOS/timeout, 3 replaced session, 4 invalid format, 5 discontinuous media, 6 decode failure. Partial media may be retained.
+- (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didFinishVideoRecordingStream:(NSString * _Nonnull)sessionIdentifier error:(NSError * _Nullable)error;
 /// Callback when an instant photo has been pushed by the device
 /// This is used for storage-less glasses that push a captured photo directly
 /// to the App over BLE for the user’s photo album.
