@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.0.1-beta.26 build20261206001 (2026-12-06)
+
+- Fixed an issue where video recording callbacks were not triggered for ABMate devices after restarting the app.
+
 ## V1.0.1-beta.25 build20261205002 (2026-12-05)
 
 - Added callbacks for video recordings streamed from compatible ABMate devices without onboard storage, providing original media, decoded images and audio, timestamps, and recording status.

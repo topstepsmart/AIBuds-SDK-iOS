@@ -1,8 +1,8 @@
 # RELEASES
 
-## V1.0.1-beta.25 (Build 20261205002)
+## V1.0.1-beta.26 (Build 20261206001)
 
-**Release date:** 2026-12-05
+**Release date:** 2026-12-06
 
 ### Features
 
@@ -50,6 +50,7 @@
 - Added hardware configuration information that indicates whether a device uses dual-microphone directional pickup, which requires users to wear the glasses for calls and AI conversations.
 - Fixed a crash when receiving JPEG live streams from compatible ABMate devices, including streams with audio.
 - Added support for receiving video recordings from compatible ABMate devices without onboard storage, including decoded images and audio, timestamps, and recording status.
+- Fixed an issue where video recording callbacks were not triggered for ABMate devices after restarting the app.
 - Improved SDK stability.
 
 ## V1.0.0 (Build 20260824001)

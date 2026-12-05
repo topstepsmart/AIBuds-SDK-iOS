@@ -10,11 +10,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		vzDdJOhYYA5OAYTNkG4mwzszbDA=
+		vdhWc/SLCQHcFy3+bIgkSBgYD0U=
 		</data>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		9/zJttyX9XBwREWw+z+Y28FTRi0=
+		c4WxkEjRTO7PvFjW5A6w9Mk3aZo=
 		</data>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		9/zJttyX9XBwREWw+z+Y28FTRi0=
+		c4WxkEjRTO7PvFjW5A6w9Mk3aZo=
 		</data>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -62,7 +62,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lmURTavCbB6Ht/E7yBmrILAJVmxpzecOmr8NGudP37U=
+			uQXGcuCAS1NwVH64P0hMEnc18ZUx0aO1Z392oBpxyhw=
 			</data>
 		</dict>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -90,7 +90,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lmURTavCbB6Ht/E7yBmrILAJVmxpzecOmr8NGudP37U=
+			uQXGcuCAS1NwVH64P0hMEnc18ZUx0aO1Z392oBpxyhw=
 			</data>
 		</dict>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
