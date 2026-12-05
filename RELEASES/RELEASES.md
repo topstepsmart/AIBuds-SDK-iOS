@@ -1,8 +1,8 @@
 # RELEASES
 
-## V1.0.1-beta.23 (Build 20261201001)
+## V1.0.1-beta.24 (Build 20261205001)
 
-**Release date:** 2026-12-01
+**Release date:** 2026-12-05
 
 ### Features
 
@@ -48,6 +48,7 @@
 - Canceling an ABMate media import now stops further downloads but keeps downloaded files and lets video stabilization finish. Once device transfer is complete, the remaining local processing cannot be canceled.
 - Added hardware configuration information that indicates whether a device has a camera without onboard storage, so apps can use instant photo capture and JPEG streaming instead.
 - Added hardware configuration information that indicates whether a device uses dual-microphone directional pickup, which requires users to wear the glasses for calls and AI conversations.
+- Fixed a crash when receiving JPEG live streams from compatible ABMate devices, including streams with audio.
 - Improved SDK stability.
 
 ## V1.0.0 (Build 20260824001)

@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.0.1-beta.24 build20261205001 (2026-12-05)
+
+- Fixed a crash when receiving JPEG live streams from compatible ABMate devices, including streams with audio.
+
 ## V1.0.1-beta.23 build20261201001 (2026-12-01)
 
 - Apps can now check whether an ABMate device has a camera without onboard storage, in which case photos must be captured instantly and streamed as JPEG instead of being saved on the device.

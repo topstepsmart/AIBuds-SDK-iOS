@@ -1649,7 +1649,7 @@ SWIFT_PROTOCOL_NAMED("DeviceDelegate")
 /// \param error the error info if failed, otherwise nil
 ///
 - (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didReceivePhotoDataForSceneRecognition:(NSData * _Nullable)photoData enhancedPhotoData:(NSData * _Nullable)enhancedPhotoData error:(NSError * _Nullable)error;
-/// Callback when an instant photo has been pushed by the device (cmd 0xBD)
+/// Callback when an instant photo has been pushed by the device
 /// This is used for storage-less glasses that push a captured photo directly
 /// to the App over BLE for the user’s photo album.
 /// \param device the device
@@ -3351,7 +3351,7 @@ SWIFT_PROTOCOL_NAMED("SDKDelegate")
 /// \param error the error info if failed, otherwise nil
 ///
 - (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didReceivePhotoDataForSceneRecognition:(NSData * _Nullable)photoData enhancedPhotoData:(NSData * _Nullable)enhancedPhotoData error:(NSError * _Nullable)error;
-/// Callback when an instant photo has been pushed by the device (cmd 0xBD)
+/// Callback when an instant photo has been pushed by the device
 /// This is used for storage-less glasses that push a captured photo directly
 /// to the App over BLE for the user’s photo album.
 /// \param device the device
@@ -5761,7 +5761,7 @@ SWIFT_PROTOCOL_NAMED("DeviceDelegate")
 /// \param error the error info if failed, otherwise nil
 ///
 - (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didReceivePhotoDataForSceneRecognition:(NSData * _Nullable)photoData enhancedPhotoData:(NSData * _Nullable)enhancedPhotoData error:(NSError * _Nullable)error;
-/// Callback when an instant photo has been pushed by the device (cmd 0xBD)
+/// Callback when an instant photo has been pushed by the device
 /// This is used for storage-less glasses that push a captured photo directly
 /// to the App over BLE for the user’s photo album.
 /// \param device the device
@@ -7463,7 +7463,7 @@ SWIFT_PROTOCOL_NAMED("SDKDelegate")
 /// \param error the error info if failed, otherwise nil
 ///
 - (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didReceivePhotoDataForSceneRecognition:(NSData * _Nullable)photoData enhancedPhotoData:(NSData * _Nullable)enhancedPhotoData error:(NSError * _Nullable)error;
-/// Callback when an instant photo has been pushed by the device (cmd 0xBD)
+/// Callback when an instant photo has been pushed by the device
 /// This is used for storage-less glasses that push a captured photo directly
 /// to the App over BLE for the user’s photo album.
 /// \param device the device
