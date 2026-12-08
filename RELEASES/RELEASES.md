@@ -1,8 +1,8 @@
 # RELEASES
 
-## V1.0.1-beta.26 (Build 20261206001)
+## V1.0.1-beta.27 (Build 20261208001)
 
-**Release date:** 2026-12-06
+**Release date:** 2026-12-08
 
 ### Features
 
@@ -51,6 +51,7 @@
 - Fixed a crash when receiving JPEG live streams from compatible ABMate devices, including streams with audio.
 - Added support for receiving video recordings from compatible ABMate devices without onboard storage, including decoded images and audio, timestamps, and recording status.
 - Fixed an issue where video recording callbacks were not triggered for ABMate devices after restarting the app.
+- Fixed an issue where JPEG live streaming on ABMate devices could fail to restart after a Bluetooth disconnection and reconnection because the previous session was still considered active.
 - Improved SDK stability.
 
 ## V1.0.0 (Build 20260824001)

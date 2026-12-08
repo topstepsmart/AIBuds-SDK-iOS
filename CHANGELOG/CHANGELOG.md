@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.0.1-beta.27 build20261208001 (2026-12-08)
+
+- Fixed an issue where JPEG live streaming on ABMate devices could fail to restart after a Bluetooth disconnection and reconnection because the previous session was still considered active.
+
 ## V1.0.1-beta.26 build20261206001 (2026-12-06)
 
 - Fixed an issue where video recording callbacks were not triggered for ABMate devices after restarting the app.
