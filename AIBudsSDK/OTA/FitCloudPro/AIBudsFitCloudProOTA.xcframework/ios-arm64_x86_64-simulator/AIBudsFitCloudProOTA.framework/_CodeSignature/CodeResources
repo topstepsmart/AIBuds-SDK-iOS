@@ -10,11 +10,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		8uzLuUeY8GoMkDXexBYCkbEj1ZE=
+		MTUdCEZqSy4wW8JIGlmNBz/y8QQ=
 		</data>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		5F/67SD5gHZhdfukiffycpLeZZc=
+		GN50uZas7yh22krTcuQORI3LlCA=
 		</data>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		5F/67SD5gHZhdfukiffycpLeZZc=
+		GN50uZas7yh22krTcuQORI3LlCA=
 		</data>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -62,7 +62,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9nQcEVDeDipOAsausB6fI8cpg9B9BnAQFOifjuVfDHs=
+			7CaEI+CS4zmqQVkBUWy2sX1FGCSxarEf8r0tgVQUCJ0=
 			</data>
 		</dict>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -90,7 +90,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9nQcEVDeDipOAsausB6fI8cpg9B9BnAQFOifjuVfDHs=
+			7CaEI+CS4zmqQVkBUWy2sX1FGCSxarEf8r0tgVQUCJ0=
 			</data>
 		</dict>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>

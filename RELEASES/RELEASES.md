@@ -1,8 +1,8 @@
 # RELEASES
 
-## V1.0.1-beta.27 (Build 20261208001)
+## V1.0.1-beta.28 (Build 20261210001)
 
-**Release date:** 2026-12-08
+**Release date:** 2026-12-10
 
 ### Features
 
@@ -52,6 +52,8 @@
 - Added support for receiving video recordings from compatible ABMate devices without onboard storage, including decoded images and audio, timestamps, and recording status.
 - Fixed an issue where video recording callbacks were not triggered for ABMate devices after restarting the app.
 - Fixed an issue where JPEG live streaming on ABMate devices could fail to restart after a Bluetooth disconnection and reconnection because the previous session was still considered active.
+- Improved ABMate media file importing so a Bluetooth disconnection no longer aborts an in-progress import: downloads over the device hotspot keep running, device-side cleanup resumes after reconnection, and the import ends only if the device stays unreachable for 60 seconds or the hotspot closes.
+- Added `mediaFileImportSuspended` and `mediaFileImportSuspendedTimeout` error codes so apps can distinguish an import that is waiting for the device to reconnect from one that has failed.
 - Improved SDK stability.
 
 ## V1.0.0 (Build 20260824001)
