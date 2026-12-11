@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.0.1-beta.29 build20261211001 (2026-12-11)
+
+- Fixed an ABMate firmware update timeout (error `4019`) that could occur when StarBurst bridge commands shared the Bluetooth connection. The SDK now resumes sending queued firmware packets in order after a bridge write completes.
+
 ## V1.0.1-beta.28 build20261210001 (2026-12-10)
 
 - Improved ABMate media file importing so a Bluetooth disconnection no longer aborts an in-progress import: downloads over the device hotspot keep running, device-side cleanup resumes after reconnection, and the import ends only if the device stays unreachable for 60 seconds or the hotspot closes.
