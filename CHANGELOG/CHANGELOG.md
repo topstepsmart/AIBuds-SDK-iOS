@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.0.1-beta.30 build20261212001 (2026-12-12)
+
+- Added support for compatible dual-battery ABMate glasses. `batteryStatusInfo` reports two entries, `.leftGlassesTemple` and `.rightGlassesTemple`, each with its own battery level and charging state. Left and right are from the wearer's perspective. Single-battery glasses continue to report `.glass`.
+
 ## V1.0.1-beta.29 build20261211001 (2026-12-11)
 
 - Fixed an ABMate firmware update timeout (error `4019`) that could occur when StarBurst bridge commands shared the Bluetooth connection. The SDK now resumes sending queued firmware packets in order after a bridge write completes.
