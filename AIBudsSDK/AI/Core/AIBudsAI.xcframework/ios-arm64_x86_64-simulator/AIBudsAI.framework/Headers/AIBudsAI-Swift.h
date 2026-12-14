@@ -794,8 +794,9 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) AIBudsLocati
 ///
 /// \param scenario The AI capability that will use the language.
 ///
-/// \param completion Called asynchronously on the main thread with a possibly
-/// empty list on success, or nil and an error on failure.
+/// \param completion Receives a possibly empty list on success or an error on failure.
+/// Called asynchronously on a background queue, including for local results
+/// and validation errors. Dispatch UI updates to the main queue.
 ///
 + (void)fetchSupportedLanguagesForVendor:(enum AIBudsAIServiceVendor)vendor scenario:(enum AIBudsAIServiceLanguageScenario)scenario completion:(void (^ _Nonnull)(NSArray<AIBudsAIServiceLanguage *> * _Nullable, NSError * _Nullable))completion;
 /// Returns the authentication mode for the specified vendor.
@@ -1635,6 +1636,8 @@ SWIFT_PROTOCOL_NAMED("AIConnectSDK")
 /// An AIServiceVendor value indicating the type of service provider (e.g. .byteDance)
 @property (nonatomic, readonly) enum AIBudsAIServiceVendor vendor;
 /// Returns the languages for this scenario, or an error if unavailable.
+/// AIBudsAISDK calls this method on a background queue. Providers must
+/// deliver both success and failure off the main thread.
 - (void)fetchSupportedLanguagesForScenario:(enum AIBudsAIServiceLanguageScenario)scenario completion:(void (^ _Nonnull)(NSArray<AIBudsAIServiceLanguage *> * _Nullable, NSError * _Nullable))completion;
 /// The authentication initiation mode for the ai service.
 ///
@@ -3030,8 +3033,9 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) AIBudsLocati
 ///
 /// \param scenario The AI capability that will use the language.
 ///
-/// \param completion Called asynchronously on the main thread with a possibly
-/// empty list on success, or nil and an error on failure.
+/// \param completion Receives a possibly empty list on success or an error on failure.
+/// Called asynchronously on a background queue, including for local results
+/// and validation errors. Dispatch UI updates to the main queue.
 ///
 + (void)fetchSupportedLanguagesForVendor:(enum AIBudsAIServiceVendor)vendor scenario:(enum AIBudsAIServiceLanguageScenario)scenario completion:(void (^ _Nonnull)(NSArray<AIBudsAIServiceLanguage *> * _Nullable, NSError * _Nullable))completion;
 /// Returns the authentication mode for the specified vendor.
@@ -3871,6 +3875,8 @@ SWIFT_PROTOCOL_NAMED("AIConnectSDK")
 /// An AIServiceVendor value indicating the type of service provider (e.g. .byteDance)
 @property (nonatomic, readonly) enum AIBudsAIServiceVendor vendor;
 /// Returns the languages for this scenario, or an error if unavailable.
+/// AIBudsAISDK calls this method on a background queue. Providers must
+/// deliver both success and failure off the main thread.
 - (void)fetchSupportedLanguagesForScenario:(enum AIBudsAIServiceLanguageScenario)scenario completion:(void (^ _Nonnull)(NSArray<AIBudsAIServiceLanguage *> * _Nullable, NSError * _Nullable))completion;
 /// The authentication initiation mode for the ai service.
 ///
