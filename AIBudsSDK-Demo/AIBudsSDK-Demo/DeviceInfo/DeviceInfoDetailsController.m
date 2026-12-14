@@ -151,11 +151,13 @@
 
         // 设备硬件配置
         AIBudsDeviceHardwareConfiguration *hardwareConfiguration = device.hardwareConfiguration;
-        NSString *hardwareDetails = [NSString stringWithFormat:@"%@: %@\n%@: %@\n%@: %@\n%@: %@",
+        NSString *hardwareDetails = [NSString stringWithFormat:@"%@: %@\n%@: %@\n%@: %@\n%@: %@\n%@: %@\n%@: %@",
             NSLocalizedString(@"LocKey.OnDeviceVoiceAssistantGuidance", comment:@"On-device Voice Assistant Guidance"), [self localizedBoolean:hardwareConfiguration.requiresOnDeviceVoiceAssistantGuidance],
             NSLocalizedString(@"LocKey.TouchInput", comment:@"Touch Input"), [self localizedBoolean:hardwareConfiguration.hasTouchInput],
             NSLocalizedString(@"LocKey.PhysicalButtonInput", comment:@"Physical Button Input"), [self localizedBoolean:hardwareConfiguration.hasPhysicalButtonInput],
-            NSLocalizedString(@"LocKey.MediaOperationsWhileCharging", comment:@"Allow Recording and File Transfers While Charging"), [self localizedBoolean:hardwareConfiguration.allowsMediaOperationsWhileCharging]
+            NSLocalizedString(@"LocKey.MediaOperationsWhileCharging", comment:@"Allow Recording and File Transfers While Charging"), [self localizedBoolean:hardwareConfiguration.allowsMediaOperationsWhileCharging],
+            NSLocalizedString(@"LocKey.CameraWithoutStorage", comment:@"Camera Without Storage (Instant Photo and JPEG Streaming)"), [self localizedBoolean:hardwareConfiguration.hasCameraWithoutStorage],
+            NSLocalizedString(@"LocKey.DualMicrophoneDirectionalPickup", comment:@"Dual-Microphone Directional Pickup (Wearing Glasses Required)"), [self localizedBoolean:hardwareConfiguration.usesDualMicrophoneDirectionalPickup]
         ];
         [self.deviceInfoItems addObject:[DeviceInfoItemModel modelWithName:NSLocalizedString(@"LocKey.HardwareConfiguration", comment:@"Hardware Configuration") detailsInfo:hardwareDetails isComplex:YES]];
 

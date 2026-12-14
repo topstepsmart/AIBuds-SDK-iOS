@@ -1034,13 +1034,13 @@ typedef NS_ENUM(NSInteger, LiveStreamingMode) {
     AVAudioPlayerNode *playerNode = [[AVAudioPlayerNode alloc] init];
     [engine attachNode:playerNode];
 
-    // PCM S16LE @ 16kHz mono — matches ABMateOpusDecoder output.
-    AVAudioFormat *format = [[AVAudioFormat alloc] initWithCommonFormat:AVAudioPCMFormatInt16
-                                                             sampleRate:16000
-                                                               channels:1
-                                                            interleaved:YES];
+    // The decoder supplies S16LE, but the playback graph uses standard Float32.
+    // Let the mixer adapt 16kHz mono to the current output route's format;
+    // connecting Int16 directly to outputNode can throw an AVFAudio exception.
+    AVAudioFormat *format = [[AVAudioFormat alloc] initStandardFormatWithSampleRate:16000
+                                                                        channels:1];
     self.pcmAudioFormat = format;
-    [engine connect:playerNode to:engine.outputNode format:format];
+    [engine connect:playerNode to:engine.mainMixerNode format:format];
     self.audioEngine = engine;
     self.audioPlayerNode = playerNode;
 }
@@ -1079,8 +1079,13 @@ typedef NS_ENUM(NSInteger, LiveStreamingMode) {
 }
 
 - (void)playPcmAudioData:(NSData *)pcmData {
-    if (!self.audioEngine || !self.audioPlayerNode || !self.pcmAudioFormat) return;
+    if (!self.audioEngine.isRunning || !self.audioPlayerNode.isPlaying || !self.pcmAudioFormat) return;
     if (pcmData.length == 0) return;
+    // A partial S16LE sample is malformed; never copy it past buffer capacity.
+    if (pcmData.length % sizeof(int16_t) != 0) {
+        XLOG_ERROR(@"%@", APP_LOG_STRING(@"Ignoring PCM audio with an incomplete 16-bit sample"));
+        return;
+    }
 
     // 16-bit samples, so frameCapacity is byteLength / 2.
     AVAudioFrameCount frameCapacity = (AVAudioFrameCount)(pcmData.length / 2);
@@ -1090,7 +1095,14 @@ typedef NS_ENUM(NSInteger, LiveStreamingMode) {
                                                               frameCapacity:frameCapacity];
     if (!buffer) return;
     buffer.frameLength = frameCapacity;
-    memcpy(buffer.int16ChannelData[0], pcmData.bytes, pcmData.length);
+    const uint8_t *bytes = pcmData.bytes;
+    float *samples = buffer.floatChannelData[0];
+    for (AVAudioFrameCount index = 0; index < frameCapacity; index++) {
+        // Decode explicitly to avoid alignment assumptions about NSData.bytes.
+        uint16_t rawSample = (uint16_t)bytes[index * 2] | ((uint16_t)bytes[index * 2 + 1] << 8);
+        int32_t signedSample = rawSample >= 0x8000 ? (int32_t)rawSample - 0x10000 : rawSample;
+        samples[index] = (float)signedSample / 32768.0f;
+    }
     [self.audioPlayerNode scheduleBuffer:buffer completionHandler:nil];
 }
 

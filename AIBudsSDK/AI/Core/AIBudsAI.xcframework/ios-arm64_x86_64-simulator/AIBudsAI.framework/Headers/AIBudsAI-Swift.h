@@ -672,6 +672,7 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _No
 @class AIBudsLocationContext;
 @class CLLocation;
 @protocol AIBudsAIConnectSDK;
+SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsAIServiceLanguageScenario)
 @class AIBudsAIServiceLanguage;
 SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsAIAuthenticationMode)
 @class AIBudsAIChatSessionConfig;
@@ -788,13 +789,15 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) AIBudsLocati
 + (void)enableBackgroundRecordingForSCODevice:(NSString * _Nonnull)bluetoothName macAddress:(NSString * _Nonnull)macAddress;
 /// Disables background recording for a SCO device.
 + (void)disableBackgroundRecordingForSCODevice;
-/// Returns all supported languages for the specified vendor.
-/// \param vendor The vendor for which to get the supported languages.
+/// Fetches the languages supported by a vendor for a specific scenario.
+/// \param vendor The installed AI service vendor to query.
 ///
+/// \param scenario The AI capability that will use the language.
 ///
-/// returns:
-/// An array of AIServiceLanguage objects representing the supported languages.
-+ (NSArray<AIBudsAIServiceLanguage *> * _Nonnull)allSupportedLanguagesForVendor:(enum AIBudsAIServiceVendor)vendor SWIFT_WARN_UNUSED_RESULT;
+/// \param completion Called asynchronously on the main thread with a possibly
+/// empty list on success, or nil and an error on failure.
+///
++ (void)fetchSupportedLanguagesForVendor:(enum AIBudsAIServiceVendor)vendor scenario:(enum AIBudsAIServiceLanguageScenario)scenario completion:(void (^ _Nonnull)(NSArray<AIBudsAIServiceLanguage *> * _Nullable, NSError * _Nullable))completion;
 /// Returns the authentication mode for the specified vendor.
 /// note:
 /// If the vendor is not authentication mode is returned.
@@ -1631,11 +1634,8 @@ SWIFT_PROTOCOL_NAMED("AIConnectSDK")
 /// returns:
 /// An AIServiceVendor value indicating the type of service provider (e.g. .byteDance)
 @property (nonatomic, readonly) enum AIBudsAIServiceVendor vendor;
-/// The supported languages for the service provider
-///
-/// returns:
-/// An array of AIServiceLanguage objects representing the supported languages
-@property (nonatomic, readonly, copy) NSArray<AIBudsAIServiceLanguage *> * _Nonnull allSupportedLanguages;
+/// Returns the languages for this scenario, or an error if unavailable.
+- (void)fetchSupportedLanguagesForScenario:(enum AIBudsAIServiceLanguageScenario)scenario completion:(void (^ _Nonnull)(NSArray<AIBudsAIServiceLanguage *> * _Nullable, NSError * _Nullable))completion;
 /// The authentication initiation mode for the ai service.
 ///
 /// returns:
@@ -2908,6 +2908,7 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _No
 @class AIBudsLocationContext;
 @class CLLocation;
 @protocol AIBudsAIConnectSDK;
+SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsAIServiceLanguageScenario)
 @class AIBudsAIServiceLanguage;
 SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsAIAuthenticationMode)
 @class AIBudsAIChatSessionConfig;
@@ -3024,13 +3025,15 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) AIBudsLocati
 + (void)enableBackgroundRecordingForSCODevice:(NSString * _Nonnull)bluetoothName macAddress:(NSString * _Nonnull)macAddress;
 /// Disables background recording for a SCO device.
 + (void)disableBackgroundRecordingForSCODevice;
-/// Returns all supported languages for the specified vendor.
-/// \param vendor The vendor for which to get the supported languages.
+/// Fetches the languages supported by a vendor for a specific scenario.
+/// \param vendor The installed AI service vendor to query.
 ///
+/// \param scenario The AI capability that will use the language.
 ///
-/// returns:
-/// An array of AIServiceLanguage objects representing the supported languages.
-+ (NSArray<AIBudsAIServiceLanguage *> * _Nonnull)allSupportedLanguagesForVendor:(enum AIBudsAIServiceVendor)vendor SWIFT_WARN_UNUSED_RESULT;
+/// \param completion Called asynchronously on the main thread with a possibly
+/// empty list on success, or nil and an error on failure.
+///
++ (void)fetchSupportedLanguagesForVendor:(enum AIBudsAIServiceVendor)vendor scenario:(enum AIBudsAIServiceLanguageScenario)scenario completion:(void (^ _Nonnull)(NSArray<AIBudsAIServiceLanguage *> * _Nullable, NSError * _Nullable))completion;
 /// Returns the authentication mode for the specified vendor.
 /// note:
 /// If the vendor is not authentication mode is returned.
@@ -3867,11 +3870,8 @@ SWIFT_PROTOCOL_NAMED("AIConnectSDK")
 /// returns:
 /// An AIServiceVendor value indicating the type of service provider (e.g. .byteDance)
 @property (nonatomic, readonly) enum AIBudsAIServiceVendor vendor;
-/// The supported languages for the service provider
-///
-/// returns:
-/// An array of AIServiceLanguage objects representing the supported languages
-@property (nonatomic, readonly, copy) NSArray<AIBudsAIServiceLanguage *> * _Nonnull allSupportedLanguages;
+/// Returns the languages for this scenario, or an error if unavailable.
+- (void)fetchSupportedLanguagesForScenario:(enum AIBudsAIServiceLanguageScenario)scenario completion:(void (^ _Nonnull)(NSArray<AIBudsAIServiceLanguage *> * _Nullable, NSError * _Nullable))completion;
 /// The authentication initiation mode for the ai service.
 ///
 /// returns:

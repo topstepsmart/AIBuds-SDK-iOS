@@ -51,6 +51,8 @@
 "LocKey.TouchInput" = "Touch Input";
 "LocKey.PhysicalButtonInput" = "Physical Button Input";
 "LocKey.MediaOperationsWhileCharging" = "Allow Audio/Video Recording and File Transfers While Charging";
+"LocKey.CameraWithoutStorage" = "Camera Without Storage (Instant Photo and JPEG Streaming)";
+"LocKey.DualMicrophoneDirectionalPickup" = "Dual-Microphone Directional Pickup (Wearing Glasses Required)";
 "LocKey.SpatialAudio" = "Spatial Audio";
 "LocKey.Multipoint" = "Multipoint";
 "LocKey.OnDeviceVoiceAssistant" = "On-device Voice Assistant";

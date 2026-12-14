@@ -1,8 +1,8 @@
 # RELEASES
 
-## V1.0.1-beta.30 (Build 20261212001)
+## V1.0.1-beta.31 (Build 20261214001)
 
-**Release date:** 2026-12-12
+**Release date:** 2026-12-14
 
 ### Features
 
@@ -25,7 +25,7 @@
 - Fixed an issue where voice data callbacks were not invoked during AI chat sessions.
 - Fixed an issue that could cause apps to crash during Jieli OTA updates.
 - Improved media file importing so hotspot disconnections during an import now terminate the operation and invoke the completion callback with an error.
-- Bump MagicHelper SDK to 2.13.2 to fix a crash in the SDK.
+- Fixed a crash by upgrading MagicHelper to 2.13.2.
 - Raised the minimum supported iOS version to 15.0 for Xcode 27 compatibility; integrating apps must update their deployment target accordingly.
 - Added support for Jieli glasses without onboard storage, including receiving captured photos directly over Bluetooth.
 - Fixed device type recognition for audio glasses.
@@ -56,6 +56,8 @@
 - Added `mediaFileImportSuspended` and `mediaFileImportSuspendedTimeout` error codes so apps can distinguish an import that is waiting for the device to reconnect from one that has failed.
 - Fixed an ABMate firmware update timeout (error `4019`) that could occur when StarBurst bridge commands shared the Bluetooth connection. The SDK now resumes sending queued firmware packets in order after a bridge write completes.
 - Added support for compatible dual-battery ABMate glasses. `batteryStatusInfo` reports two entries, `.leftGlassesTemple` and `.rightGlassesTemple`, each with its own battery level and charging state. Left and right are from the wearer's perspective. Single-battery glasses continue to report `.glass`.
+- **Breaking change:** Replaced `AIBudsAISDK.allSupportedLanguages(for:)` with `AIBudsAISDK.fetchSupportedLanguages(for:scenario:completion:)`. In Objective-C, replace `allSupportedLanguagesForVendor:` with `fetchSupportedLanguagesForVendor:scenario:completion:`. Specify the vendor and scenario. The completion handler delivers the language list or an error asynchronously on the main thread.
+- Updated MagicHelper to 2.14.1. MLTCloud now fetches separate language lists for simultaneous interpretation, speech recognition, text translation, and text-to-speech. AI chat continues to use the built-in list. StarBurst uses its own built-in list for all five scenarios.
 - Improved SDK stability.
 
 ## V1.0.0 (Build 20260824001)

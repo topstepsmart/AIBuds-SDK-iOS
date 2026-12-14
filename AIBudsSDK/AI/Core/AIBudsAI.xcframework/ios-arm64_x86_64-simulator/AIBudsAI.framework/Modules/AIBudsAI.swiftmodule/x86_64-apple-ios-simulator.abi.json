@@ -2194,69 +2194,91 @@
             ]
           },
           {
-            "kind": "Var",
-            "name": "allSupportedLanguages",
-            "printedName": "allSupportedLanguages",
+            "kind": "Function",
+            "name": "fetchSupportedLanguages",
+            "printedName": "fetchSupportedLanguages(for:completion:)",
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "Array",
-                "printedName": "[AIBudsAIFoundation.AIServiceLanguage]",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AIServiceLanguageScenario",
+                "printedName": "AIBudsAIFoundation.AIServiceLanguageScenario",
+                "usr": "c:@M@AIBudsAIFoundation@E@AIBudsAIServiceLanguageScenario"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "([AIBudsAIFoundation.AIServiceLanguage]?, Foundation.NSError?) -> ()",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "AIServiceLanguage",
-                    "printedName": "AIBudsAIFoundation.AIServiceLanguage",
-                    "usr": "c:@M@AIBudsAIFoundation@objc(cs)AIBudsAIServiceLanguage"
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Tuple",
+                    "printedName": "([AIBudsAIFoundation.AIServiceLanguage]?, Foundation.NSError?)",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "[AIBudsAIFoundation.AIServiceLanguage]?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Array",
+                            "printedName": "[AIBudsAIFoundation.AIServiceLanguage]",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "AIServiceLanguage",
+                                "printedName": "AIBudsAIFoundation.AIServiceLanguage",
+                                "usr": "c:@M@AIBudsAIFoundation@objc(cs)AIBudsAIServiceLanguage"
+                              }
+                            ],
+                            "usr": "s:Sa"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "Foundation.NSError?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "NSError",
+                            "printedName": "Foundation.NSError",
+                            "usr": "c:objc(cs)NSError"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      }
+                    ]
                   }
-                ],
-                "usr": "s:Sa"
+                ]
               }
             ],
-            "declKind": "Var",
-            "usr": "c:@M@AIBudsAI@objc(pl)AIBudsAIConnectSDK(py)allSupportedLanguages",
-            "mangledName": "$s8AIBudsAI12AIConnectSDKP21allSupportedLanguagesSay0A12AIFoundation17AIServiceLanguageCGvp",
+            "declKind": "Func",
+            "usr": "c:@M@AIBudsAI@objc(pl)AIBudsAIConnectSDK(im)fetchSupportedLanguagesForScenario:completion:",
+            "mangledName": "$s8AIBudsAI12AIConnectSDKP23fetchSupportedLanguages3for10completiony0A12AIFoundation25AIServiceLanguageScenarioO_ySayAG0kL0CGSg_So7NSErrorCSgtctF",
             "moduleName": "AIBudsAI",
+            "genericSig": "<τ_0_0 where τ_0_0 : AIBudsAI.AIConnectSDK>",
+            "sugared_genericSig": "<Self where Self : AIBudsAI.AIConnectSDK>",
             "protocolReq": true,
+            "objc_name": "fetchSupportedLanguagesForScenario:completion:",
             "declAttributes": [
               "ObjC",
               "RawDocComment"
             ],
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Array",
-                    "printedName": "[AIBudsAIFoundation.AIServiceLanguage]",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "AIServiceLanguage",
-                        "printedName": "AIBudsAIFoundation.AIServiceLanguage",
-                        "usr": "c:@M@AIBudsAIFoundation@objc(cs)AIBudsAIServiceLanguage"
-                      }
-                    ],
-                    "usr": "s:Sa"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@AIBudsAI@objc(pl)AIBudsAIConnectSDK(im)allSupportedLanguages",
-                "mangledName": "$s8AIBudsAI12AIConnectSDKP21allSupportedLanguagesSay0A12AIFoundation17AIServiceLanguageCGvg",
-                "moduleName": "AIBudsAI",
-                "genericSig": "<τ_0_0 where τ_0_0 : AIBudsAI.AIConnectSDK>",
-                "sugared_genericSig": "<Self where Self : AIBudsAI.AIConnectSDK>",
-                "protocolReq": true,
-                "declAttributes": [
-                  "ObjC"
-                ],
-                "reqNewWitnessTableEntry": true,
-                "accessorKind": "get"
-              }
-            ]
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
           },
           {
             "kind": "Var",
@@ -20676,36 +20698,88 @@
           },
           {
             "kind": "Function",
-            "name": "allSupportedLanguages",
-            "printedName": "allSupportedLanguages(for:)",
+            "name": "fetchSupportedLanguages",
+            "printedName": "fetchSupportedLanguages(for:scenario:completion:)",
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "Array",
-                "printedName": "[AIBudsAIFoundation.AIServiceLanguage]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "AIServiceLanguage",
-                    "printedName": "AIBudsAIFoundation.AIServiceLanguage",
-                    "usr": "c:@M@AIBudsAIFoundation@objc(cs)AIBudsAIServiceLanguage"
-                  }
-                ],
-                "usr": "s:Sa"
+                "name": "Void",
+                "printedName": "()"
               },
               {
                 "kind": "TypeNominal",
                 "name": "AIServiceVendor",
                 "printedName": "AIBudsAIFoundation.AIServiceVendor",
                 "usr": "c:@M@AIBudsAIFoundation@E@AIBudsAIServiceVendor"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AIServiceLanguageScenario",
+                "printedName": "AIBudsAIFoundation.AIServiceLanguageScenario",
+                "usr": "c:@M@AIBudsAIFoundation@E@AIBudsAIServiceLanguageScenario"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "([AIBudsAIFoundation.AIServiceLanguage]?, Foundation.NSError?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Tuple",
+                    "printedName": "([AIBudsAIFoundation.AIServiceLanguage]?, Foundation.NSError?)",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "[AIBudsAIFoundation.AIServiceLanguage]?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Array",
+                            "printedName": "[AIBudsAIFoundation.AIServiceLanguage]",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "AIServiceLanguage",
+                                "printedName": "AIBudsAIFoundation.AIServiceLanguage",
+                                "usr": "c:@M@AIBudsAIFoundation@objc(cs)AIBudsAIServiceLanguage"
+                              }
+                            ],
+                            "usr": "s:Sa"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "Foundation.NSError?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "NSError",
+                            "printedName": "Foundation.NSError",
+                            "usr": "c:objc(cs)NSError"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "declKind": "Func",
-            "usr": "c:@M@AIBudsAI@objc(cs)AIBudsAISDK(cm)allSupportedLanguagesForVendor:",
-            "mangledName": "$s8AIBudsAI0A5AISDKC21allSupportedLanguages3forSay0A12AIFoundation17AIServiceLanguageCGAF0I6VendorO_tFZ",
+            "usr": "c:@M@AIBudsAI@objc(cs)AIBudsAISDK(cm)fetchSupportedLanguagesForVendor:scenario:completion:",
+            "mangledName": "$s8AIBudsAI0A5AISDKC23fetchSupportedLanguages3for8scenario10completiony0A12AIFoundation15AIServiceVendorO_AH0K16LanguageScenarioOySayAH0kM0CGSg_So7NSErrorCSgtctFZ",
             "moduleName": "AIBudsAI",
             "static": true,
-            "objc_name": "allSupportedLanguagesForVendor:",
+            "objc_name": "fetchSupportedLanguagesForVendor:scenario:completion:",
             "declAttributes": [
               "Final",
               "AccessControl",
@@ -25223,21 +25297,21 @@
       "kind": "StringLiteral",
       "offset": 257,
       "length": 15,
-      "value": "\"1.0.1-beta.30\""
+      "value": "\"1.0.1-beta.31\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 388,
       "length": 13,
-      "value": "\"20261212001\""
+      "value": "\"20261214001\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 503,
       "length": 12,
-      "value": "\"2026-12-12\""
+      "value": "\"2026-12-14\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsAI\/Context(上下文)\/LocationContext.swift",

@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## V1.0.1-beta.31 build20261214001 (2026-12-14)
+
+- **Breaking change:** Replaced `AIBudsAISDK.allSupportedLanguages(for:)` with `AIBudsAISDK.fetchSupportedLanguages(for:scenario:completion:)`. In Objective-C, replace `allSupportedLanguagesForVendor:` with `fetchSupportedLanguagesForVendor:scenario:completion:`. Specify the vendor and scenario. The completion handler delivers the language list or an error asynchronously on the main thread.
+- Updated MagicHelper to 2.14.1. MLTCloud now fetches separate language lists for simultaneous interpretation, speech recognition, text translation, and text-to-speech. AI chat continues to use the built-in list. StarBurst uses its own built-in list for all five scenarios.
+
 ## V1.0.1-beta.30 build20261212001 (2026-12-12)
 
 - Added support for compatible dual-battery ABMate glasses. `batteryStatusInfo` reports two entries, `.leftGlassesTemple` and `.rightGlassesTemple`, each with its own battery level and charging state. Left and right are from the wearer's perspective. Single-battery glasses continue to report `.glass`.

@@ -103,20 +103,6 @@
     return planNames;
 }
 
-+(NSArray<NSString*>*) supportedSpeechLanguagesForVendor:(AIBudsAIServiceVendor)vendor {
-    
-    switch (vendor) {
-        case AIBudsAIServiceVendorStarBurst:
-            return [[AIBudsAISDK allSupportedLanguagesForVendor:AIBudsAIServiceVendorStarBurst] valueForKey:@"languageCode"];
-        case AIBudsAIServiceVendorMltcloud:
-            return [[AIBudsAISDK allSupportedLanguagesForVendor:AIBudsAIServiceVendorMltcloud] valueForKey:@"languageCode"];
-        default:
-            return @[];
-    }
-}
-
-
-
 /// Initialize settings controller
 - (instancetype)initWithSettings:(AIChatSettings *)settings {
     self = [super init];
@@ -346,18 +332,30 @@
     
     if (indexPath.section == 1) {
         if (indexPath.row == 0) {
-            NSString* languageCode = self.settings.sessionCfg.languageForSpeechInput;
-            NSArray<NSString*>* supportedLanguages = [AIChatSettingsController supportedSpeechLanguagesForVendor:self.settings.serviceVendor];
+            AIBudsAIServiceVendor vendor = self.settings.serviceVendor;
             __weak typeof(self) weakSelf = self;
-            AIChatSpeechLanguageSelectController* selectVC = [[AIChatSpeechLanguageSelectController alloc] initWithSupportedLanguages:supportedLanguages defaultLanguage:languageCode completion:^(NSString * _Nonnull languageCode) {
+            [AIBudsAISDK fetchSupportedLanguagesForVendor:vendor
+                                                scenario:AIBudsAIServiceLanguageScenarioAIChat
+                                              completion:^(NSArray<AIBudsAIServiceLanguage *> *languages, NSError *error) {
                 __strong typeof(weakSelf) strongSelf = weakSelf;
-                if (!strongSelf) {
+                if (!strongSelf || strongSelf.navigationController.topViewController != strongSelf ||
+                    strongSelf.settings.serviceVendor != vendor) {
                     return;
                 }
-                strongSelf.settings.sessionCfg.languageForSpeechInput = languageCode;
-                [strongSelf.tableView reloadRowsAtIndexPaths:@[indexPath] withRowAnimation:UITableViewRowAnimationNone];
+                if (error) {
+                    XLOG_ERROR(@"%@", APP_LOG_STRING(@"获取 AI 对话语言列表失败：%@", error));
+                    return;
+                }
+                AIChatSpeechLanguageSelectController *selectVC = [[AIChatSpeechLanguageSelectController alloc]
+                    initWithSupportedLanguages:[languages valueForKey:@"languageCode"]
+                               defaultLanguage:strongSelf.settings.sessionCfg.languageForSpeechInput
+                                    completion:^(NSString *languageCode) {
+                    __strong typeof(weakSelf) controller = weakSelf;
+                    controller.settings.sessionCfg.languageForSpeechInput = languageCode;
+                    [controller.tableView reloadRowsAtIndexPaths:@[indexPath] withRowAnimation:UITableViewRowAnimationNone];
+                }];
+                [strongSelf.navigationController pushViewController:selectVC animated:YES];
             }];
-            [self.navigationController pushViewController:selectVC animated:YES];
         }
         else if (indexPath.row == 3) {
             // 最大停顿时长调整

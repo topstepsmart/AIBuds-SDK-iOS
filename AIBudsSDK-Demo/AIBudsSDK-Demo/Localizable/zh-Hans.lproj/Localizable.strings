@@ -53,6 +53,8 @@
 "LocKey.TouchInput" = "触控输入";
 "LocKey.PhysicalButtonInput" = "实体按键输入";
 "LocKey.MediaOperationsWhileCharging" = "允许充电时录音、录像和文件传输";
+"LocKey.CameraWithoutStorage" = "摄像头无存储（使用即时拍照和 JPEG 串流）";
+"LocKey.DualMicrophoneDirectionalPickup" = "双麦克风定向拾音（需佩戴眼镜通话和 AI 对话）";
 "LocKey.SpatialAudio" = "空间音频";
 "LocKey.Multipoint" = "多点连接";
 "LocKey.OnDeviceVoiceAssistant" = "离线语音助手";
