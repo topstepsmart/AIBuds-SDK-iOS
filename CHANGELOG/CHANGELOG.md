@@ -3,8 +3,8 @@
 ## V1.0.1-beta.32 build20261215001 (2026-12-15)
 
 - Added callbacks that let apps handle requests from compatible ABMate devices to start or stop AI audio recording on site or during a call.
-- Apps can now use `summary(withText:options:streamResultHandler:)` to receive an HTML mind map with the final MagicHelper summary. Set `requiresMindMap` to report an error if the map is missing. StarBurst supports text-only summaries.
-- Fixed an issue where MagicHelper used a single language list to validate language selections across speech recognition, simultaneous interpretation, and text translation, even when those services supported different languages.
+- Streaming AI summaries can now include an HTML mind map in the final result when the service supports it.
+- Fixed an issue where language validation could ignore differences in language support across speech recognition, simultaneous interpretation, and text translation.
 
 ## V1.0.1-beta.31 build20261214001 (2026-12-14)
 
