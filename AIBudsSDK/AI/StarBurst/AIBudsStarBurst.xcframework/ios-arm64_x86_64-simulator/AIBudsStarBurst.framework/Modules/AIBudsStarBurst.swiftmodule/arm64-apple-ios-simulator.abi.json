@@ -56,6 +56,17 @@
       },
       {
         "kind": "Import",
+        "name": "AIBudsFoundation",
+        "printedName": "AIBudsFoundation",
+        "declKind": "Import",
+        "moduleName": "AIBudsStarBurst",
+        "declAttributes": [
+          "AccessControl",
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "AIBuds",
         "printedName": "AIBuds",
         "declKind": "Import",
@@ -3571,12 +3582,13 @@
       },
       {
         "kind": "Import",
-        "name": "Network",
-        "printedName": "Network",
+        "name": "AIBudsFoundation",
+        "printedName": "AIBudsFoundation",
         "declKind": "Import",
         "moduleName": "AIBudsStarBurst",
         "declAttributes": [
-          "AccessControl"
+          "AccessControl",
+          "SPIAccessControl"
         ]
       },
       {
@@ -4287,21 +4299,21 @@
       "kind": "StringLiteral",
       "offset": 257,
       "length": 15,
-      "value": "\"1.0.1-beta.31\""
+      "value": "\"1.0.1-beta.32\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 388,
       "length": 13,
-      "value": "\"20261214001\""
+      "value": "\"20261215001\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 503,
       "length": 12,
-      "value": "\"2026-12-14\""
+      "value": "\"2026-12-15\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsStarBurst\/AIBudsStarBurst.swift",
@@ -4362,49 +4374,49 @@
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsStarBurst\/AIBudsStarBurstSDK.swift",
       "kind": "StringLiteral",
-      "offset": 2000,
+      "offset": 2090,
       "length": 100,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsStarBurst\/AIBudsStarBurstSDK.swift",
       "kind": "StringLiteral",
-      "offset": 2018,
+      "offset": 2108,
       "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsStarBurst\/AIBudsStarBurstSDK.swift",
       "kind": "StringLiteral",
-      "offset": 2029,
+      "offset": 2119,
       "length": 1,
       "value": "\" V\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsStarBurst\/AIBudsStarBurstSDK.swift",
       "kind": "StringLiteral",
-      "offset": 2045,
+      "offset": 2135,
       "length": 1,
       "value": "\" (Build\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsStarBurst\/AIBudsStarBurstSDK.swift",
       "kind": "StringLiteral",
-      "offset": 2064,
+      "offset": 2154,
       "length": 1,
       "value": "\") Release Date: \""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsStarBurst\/AIBudsStarBurstSDK.swift",
       "kind": "StringLiteral",
-      "offset": 2099,
+      "offset": 2189,
       "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsStarBurst\/AIBudsStarBurstSDK.swift",
       "kind": "StringLiteral",
-      "offset": 2464,
+      "offset": 2554,
       "length": 11,
       "value": "\"ByteDance\""
     },

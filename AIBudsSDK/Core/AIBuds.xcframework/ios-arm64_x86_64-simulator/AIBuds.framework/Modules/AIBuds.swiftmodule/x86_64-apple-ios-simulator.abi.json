@@ -9849,6 +9849,82 @@
           {
             "kind": "Function",
             "name": "device",
+            "printedName": "device(_:didRequestStartAIAudioRecording:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DeviceConvertible",
+                "printedName": "any AIBuds.DeviceConvertible",
+                "usr": "c:@M@AIBuds@objc(pl)AIBudsDeviceConvertible"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "RecordingScene",
+                "printedName": "AIBudsFoundation.RecordingScene",
+                "usr": "c:@M@AIBudsFoundation@E@AIBudsRecordingScene"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AIBuds@objc(pl)AIBudsDeviceDelegate(im)device:didRequestStartAIAudioRecording:",
+            "mangledName": "$s6AIBuds14DeviceDelegateP6device_31didRequestStartAIAudioRecordingyAA0B11Convertible_p_0A10Foundation0I5SceneOtF",
+            "moduleName": "AIBuds",
+            "genericSig": "<τ_0_0 where τ_0_0 : AIBuds.DeviceDelegate>",
+            "sugared_genericSig": "<Self where Self : AIBuds.DeviceDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "Optional",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "device",
+            "printedName": "device(_:didRequestStopAIAudioRecording:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DeviceConvertible",
+                "printedName": "any AIBuds.DeviceConvertible",
+                "usr": "c:@M@AIBuds@objc(pl)AIBudsDeviceConvertible"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "RecordingScene",
+                "printedName": "AIBudsFoundation.RecordingScene",
+                "usr": "c:@M@AIBudsFoundation@E@AIBudsRecordingScene"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AIBuds@objc(pl)AIBudsDeviceDelegate(im)device:didRequestStopAIAudioRecording:",
+            "mangledName": "$s6AIBuds14DeviceDelegateP6device_30didRequestStopAIAudioRecordingyAA0B11Convertible_p_0A10Foundation0I5SceneOtF",
+            "moduleName": "AIBuds",
+            "genericSig": "<τ_0_0 where τ_0_0 : AIBuds.DeviceDelegate>",
+            "sugared_genericSig": "<Self where Self : AIBuds.DeviceDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "Optional",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "device",
             "printedName": "device(_:didReceiveOpusAudioData:decodedPCMAudioData:purpose:)",
             "children": [
               {
@@ -12850,6 +12926,82 @@
             "declKind": "Func",
             "usr": "c:@M@AIBuds@objc(pl)AIBudsSDKDelegate(im)device:didReceiveHotspotAddress:",
             "mangledName": "$s6AIBuds11SDKDelegateP6device_24didReceiveHotspotAddressyAA17DeviceConvertible_p_SStF",
+            "moduleName": "AIBuds",
+            "genericSig": "<τ_0_0 where τ_0_0 : AIBuds.SDKDelegate>",
+            "sugared_genericSig": "<Self where Self : AIBuds.SDKDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "Optional",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "device",
+            "printedName": "device(_:didRequestStartAIAudioRecording:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DeviceConvertible",
+                "printedName": "any AIBuds.DeviceConvertible",
+                "usr": "c:@M@AIBuds@objc(pl)AIBudsDeviceConvertible"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "RecordingScene",
+                "printedName": "AIBudsFoundation.RecordingScene",
+                "usr": "c:@M@AIBudsFoundation@E@AIBudsRecordingScene"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AIBuds@objc(pl)AIBudsSDKDelegate(im)device:didRequestStartAIAudioRecording:",
+            "mangledName": "$s6AIBuds11SDKDelegateP6device_31didRequestStartAIAudioRecordingyAA17DeviceConvertible_p_0A10Foundation0H5SceneOtF",
+            "moduleName": "AIBuds",
+            "genericSig": "<τ_0_0 where τ_0_0 : AIBuds.SDKDelegate>",
+            "sugared_genericSig": "<Self where Self : AIBuds.SDKDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "Optional",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "device",
+            "printedName": "device(_:didRequestStopAIAudioRecording:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DeviceConvertible",
+                "printedName": "any AIBuds.DeviceConvertible",
+                "usr": "c:@M@AIBuds@objc(pl)AIBudsDeviceConvertible"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "RecordingScene",
+                "printedName": "AIBudsFoundation.RecordingScene",
+                "usr": "c:@M@AIBudsFoundation@E@AIBudsRecordingScene"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AIBuds@objc(pl)AIBudsSDKDelegate(im)device:didRequestStopAIAudioRecording:",
+            "mangledName": "$s6AIBuds11SDKDelegateP6device_30didRequestStopAIAudioRecordingyAA17DeviceConvertible_p_0A10Foundation0H5SceneOtF",
             "moduleName": "AIBuds",
             "genericSig": "<τ_0_0 where τ_0_0 : AIBuds.SDKDelegate>",
             "sugared_genericSig": "<Self where Self : AIBuds.SDKDelegate>",
@@ -38765,21 +38917,21 @@
       "kind": "StringLiteral",
       "offset": 257,
       "length": 15,
-      "value": "\"1.0.1-beta.31\""
+      "value": "\"1.0.1-beta.32\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 388,
       "length": 13,
-      "value": "\"20261214001\""
+      "value": "\"20261215001\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 503,
       "length": 12,
-      "value": "\"2026-12-14\""
+      "value": "\"2026-12-15\""
     }
   ]
 }

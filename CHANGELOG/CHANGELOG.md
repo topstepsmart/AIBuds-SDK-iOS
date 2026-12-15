@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## V1.0.1-beta.32 build20261215001 (2026-12-15)
+
+- Added callbacks that let apps handle requests from compatible ABMate devices to start or stop AI audio recording on site or during a call.
+- Apps can now use `summary(withText:options:streamResultHandler:)` to receive an HTML mind map with the final MagicHelper summary. Set `requiresMindMap` to report an error if the map is missing. StarBurst supports text-only summaries.
+- Fixed an issue where MagicHelper used a single language list to validate language selections across speech recognition, simultaneous interpretation, and text translation, even when those services supported different languages.
+
 ## V1.0.1-beta.31 build20261214001 (2026-12-14)
 
 - **Breaking change:** Replaced `AIBudsAISDK.allSupportedLanguages(for:)` with `AIBudsAISDK.fetchSupportedLanguages(for:scenario:completion:)`. In Objective-C, replace `allSupportedLanguagesForVendor:` with `fetchSupportedLanguagesForVendor:scenario:completion:`. Specify the vendor and scenario.

@@ -1624,6 +1624,18 @@ SWIFT_PROTOCOL_NAMED("DeviceDelegate")
 /// \param hotspotAddress the latest hotspot address
 ///
 - (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didReceiveHotspotAddress:(NSString * _Nonnull)hotspotAddress;
+/// Called when the device asks the app to start AI audio recording.
+/// \param device The requesting device.
+///
+/// \param scene The requested on-site or call recording scene.
+///
+- (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didRequestStartAIAudioRecording:(enum AIBudsRecordingScene)scene;
+/// Called when the device asks the app to stop AI audio recording.
+/// \param device The requesting device.
+///
+/// \param scene The on-site or call recording scene to stop.
+///
+- (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didRequestStopAIAudioRecording:(enum AIBudsRecordingScene)scene;
 /// Callback when opus audio data received
 /// \param device the device
 ///
@@ -3340,6 +3352,18 @@ SWIFT_PROTOCOL_NAMED("SDKDelegate")
 /// \param hotspotAddress the latest hotspot address
 ///
 - (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didReceiveHotspotAddress:(NSString * _Nonnull)hotspotAddress;
+/// Called when the device asks the app to start AI audio recording.
+/// \param device The requesting device.
+///
+/// \param scene The requested on-site or call recording scene.
+///
+- (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didRequestStartAIAudioRecording:(enum AIBudsRecordingScene)scene;
+/// Called when the device asks the app to stop AI audio recording.
+/// \param device The requesting device.
+///
+/// \param scene The on-site or call recording scene to stop.
+///
+- (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didRequestStopAIAudioRecording:(enum AIBudsRecordingScene)scene;
 /// Callback when opus audio data received
 /// \param device the device
 ///
@@ -5769,6 +5793,18 @@ SWIFT_PROTOCOL_NAMED("DeviceDelegate")
 /// \param hotspotAddress the latest hotspot address
 ///
 - (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didReceiveHotspotAddress:(NSString * _Nonnull)hotspotAddress;
+/// Called when the device asks the app to start AI audio recording.
+/// \param device The requesting device.
+///
+/// \param scene The requested on-site or call recording scene.
+///
+- (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didRequestStartAIAudioRecording:(enum AIBudsRecordingScene)scene;
+/// Called when the device asks the app to stop AI audio recording.
+/// \param device The requesting device.
+///
+/// \param scene The on-site or call recording scene to stop.
+///
+- (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didRequestStopAIAudioRecording:(enum AIBudsRecordingScene)scene;
 /// Callback when opus audio data received
 /// \param device the device
 ///
@@ -7485,6 +7521,18 @@ SWIFT_PROTOCOL_NAMED("SDKDelegate")
 /// \param hotspotAddress the latest hotspot address
 ///
 - (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didReceiveHotspotAddress:(NSString * _Nonnull)hotspotAddress;
+/// Called when the device asks the app to start AI audio recording.
+/// \param device The requesting device.
+///
+/// \param scene The requested on-site or call recording scene.
+///
+- (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didRequestStartAIAudioRecording:(enum AIBudsRecordingScene)scene;
+/// Called when the device asks the app to stop AI audio recording.
+/// \param device The requesting device.
+///
+/// \param scene The on-site or call recording scene to stop.
+///
+- (void)device:(id <AIBudsDeviceConvertible> _Nonnull)device didRequestStopAIAudioRecording:(enum AIBudsRecordingScene)scene;
 /// Callback when opus audio data received
 /// \param device the device
 ///

@@ -326,6 +326,11 @@ extension AIBudsAIFoundation::AIAudioFormat : Swift::CustomDebugStringConvertibl
     get
   }
 }
+extension AIBudsAIFoundation::AIServiceLanguageScenario : Swift::CustomDebugStringConvertible {
+  public var debugDescription: Swift::String {
+    get
+  }
+}
 @objc(AIBudsAIServiceVendor) public enum AIServiceVendor : Swift::Int, Swift::CaseIterable {
   case none = 0
   case starBurst = 1

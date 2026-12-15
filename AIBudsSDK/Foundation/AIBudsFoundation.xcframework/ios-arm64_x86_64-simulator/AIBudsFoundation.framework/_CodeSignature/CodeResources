@@ -26,15 +26,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		o58wqtRKBCoH0Jb+5jVCa02jgZQ=
+		Ji/PY2u0CSAJB+6Oa2CjlpKUBFk=
 		</data>
 		<key>Modules/AIBudsFoundation.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		aIk6/F4sAINVwpY+45hKgCHBgcY=
+		2k4OKwkn3Gjwhb6s3T0NT8Bhig0=
 		</data>
 		<key>Modules/AIBudsFoundation.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		rleDgynl+bJSG1rYEBa/tZtLbiY=
+		dfNv1XrJx0ciZJBCkrVmZSOaidQ=
 		</data>
 		<key>Modules/AIBudsFoundation.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>Modules/AIBudsFoundation.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		aIk6/F4sAINVwpY+45hKgCHBgcY=
+		2k4OKwkn3Gjwhb6s3T0NT8Bhig0=
 		</data>
 		<key>Modules/AIBudsFoundation.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		uQep7eYkwsBzP6Rfp8arWLQxzh4=
+		JvVkpjbLbMeoOY9hdVxzdLrtf4Y=
 		</data>
 		<key>Modules/AIBudsFoundation.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -106,14 +106,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			67P3gRiC6XlSwRJj5jNWcW+I3/OBIBRutpBvIOM+UDc=
+			Nnl7xlLZytrn4F9GwiTm+/ZhF+F5GwyCWRXbKJVi+Tw=
 			</data>
 		</dict>
 		<key>Modules/AIBudsFoundation.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VIR2WtnvSIdO0UWynUxTGC7nXMVwiIRNDwQj75Chf2Y=
+			D/MJT4O8Xdebb9MEHiz5dL4iIo/8ykyk0nhg5pzbCOI=
 			</data>
 		</dict>
 		<key>Modules/AIBudsFoundation.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -134,14 +134,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			67P3gRiC6XlSwRJj5jNWcW+I3/OBIBRutpBvIOM+UDc=
+			Nnl7xlLZytrn4F9GwiTm+/ZhF+F5GwyCWRXbKJVi+Tw=
 			</data>
 		</dict>
 		<key>Modules/AIBudsFoundation.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			prgonflIJa+XegQ3wFlbISwZWPhARWScOvSiM78BPKA=
+			6HhyKcnfM9M5VHf6hNktSu2gXaiHTukHA3wpXqKmE+Q=
 			</data>
 		</dict>
 		<key>Modules/AIBudsFoundation.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>

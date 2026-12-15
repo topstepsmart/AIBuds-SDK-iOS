@@ -4307,6 +4307,13 @@ extension AIBudsFoundation::_UnsafeBitSet.AIBudsFoundation::Index {
   }
   @_spi(AIBudsInternal) @objc deinit
 }
+@_spi(AIBudsInternal) @_hasMissingDesignatedInitializers final public class InternetMonitor {
+  @_spi(AIBudsInternal) public static let shared: AIBudsFoundation::InternetMonitor
+  @_spi(AIBudsInternal) final public var isOffline: Swift::Bool {
+    @_spi(AIBudsInternal) get
+  }
+  @_spi(AIBudsInternal) @objc deinit
+}
 extension AIBudsFoundation::AIChatAudioChannel : Swift::Equatable {}
 extension AIBudsFoundation::AIChatAudioChannel : Swift::Hashable {}
 extension AIBudsFoundation::AIChatAudioChannel : Swift::RawRepresentable {}

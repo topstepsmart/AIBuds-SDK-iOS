@@ -1,8 +1,8 @@
 # RELEASES
 
-## V1.0.1-beta.31 (Build 20261214001)
+## V1.0.1-beta.32 (Build 20261215001)
 
-**Release date:** 2026-12-14
+**Release date:** 2026-12-15
 
 ### Features
 
@@ -57,6 +57,9 @@
 - Fixed an ABMate firmware update timeout (error `4019`) that could occur when StarBurst bridge commands shared the Bluetooth connection. The SDK now resumes sending queued firmware packets in order after a bridge write completes.
 - Added support for compatible dual-battery ABMate glasses. `batteryStatusInfo` reports two entries, `.leftGlassesTemple` and `.rightGlassesTemple`, each with its own battery level and charging state. Left and right are from the wearer's perspective. Single-battery glasses continue to report `.glass`.
 - **Breaking change:** Replaced `AIBudsAISDK.allSupportedLanguages(for:)` with `AIBudsAISDK.fetchSupportedLanguages(for:scenario:completion:)`. In Objective-C, replace `allSupportedLanguagesForVendor:` with `fetchSupportedLanguagesForVendor:scenario:completion:`. Specify the vendor and scenario.
+- Added callbacks that let apps handle requests from compatible ABMate devices to start or stop AI audio recording on site or during a call.
+- MagicHelper streaming summaries can now include an HTML mind map in the final result.
+- Fixed an issue where MagicHelper used a single language list to validate language selections across speech recognition, simultaneous interpretation, and text translation, even when those services supported different languages.
 - Improved SDK stability.
 
 ## V1.0.0 (Build 20260824001)

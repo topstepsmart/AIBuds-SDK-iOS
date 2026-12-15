@@ -325,6 +325,30 @@
     return cell;
 }
 
+- (void)showSpeechLanguages:(NSArray<AIBudsAIServiceLanguage *> *)languages
+                      error:(NSError *)error
+                  forVendor:(AIBudsAIServiceVendor)vendor
+                atIndexPath:(NSIndexPath *)indexPath {
+    if (self.navigationController.topViewController != self || self.settings.serviceVendor != vendor) {
+        return;
+    }
+    if (error) {
+        XLOG_ERROR(@"%@", APP_LOG_STRING(@"获取 AI 对话语言列表失败：%@", error));
+        return;
+    }
+
+    __weak typeof(self) weakSelf = self;
+    AIChatSpeechLanguageSelectController *selectVC = [[AIChatSpeechLanguageSelectController alloc]
+        initWithSupportedLanguages:[languages valueForKey:@"languageCode"]
+                   defaultLanguage:self.settings.sessionCfg.languageForSpeechInput
+                        completion:^(NSString *languageCode) {
+        __strong typeof(weakSelf) controller = weakSelf;
+        controller.settings.sessionCfg.languageForSpeechInput = languageCode;
+        [controller.tableView reloadRowsAtIndexPaths:@[indexPath] withRowAnimation:UITableViewRowAnimationNone];
+    }];
+    [self.navigationController pushViewController:selectVC animated:YES];
+}
+
 #pragma mark - UITableViewDelegate
 
 - (void)tableView:(UITableView *)tableView didSelectRowAtIndexPath:(NSIndexPath *)indexPath {
@@ -337,24 +361,9 @@
             [AIBudsAISDK fetchSupportedLanguagesForVendor:vendor
                                                 scenario:AIBudsAIServiceLanguageScenarioAIChat
                                               completion:^(NSArray<AIBudsAIServiceLanguage *> *languages, NSError *error) {
-                __strong typeof(weakSelf) strongSelf = weakSelf;
-                if (!strongSelf || strongSelf.navigationController.topViewController != strongSelf ||
-                    strongSelf.settings.serviceVendor != vendor) {
-                    return;
-                }
-                if (error) {
-                    XLOG_ERROR(@"%@", APP_LOG_STRING(@"获取 AI 对话语言列表失败：%@", error));
-                    return;
-                }
-                AIChatSpeechLanguageSelectController *selectVC = [[AIChatSpeechLanguageSelectController alloc]
-                    initWithSupportedLanguages:[languages valueForKey:@"languageCode"]
-                               defaultLanguage:strongSelf.settings.sessionCfg.languageForSpeechInput
-                                    completion:^(NSString *languageCode) {
-                    __strong typeof(weakSelf) controller = weakSelf;
-                    controller.settings.sessionCfg.languageForSpeechInput = languageCode;
-                    [controller.tableView reloadRowsAtIndexPaths:@[indexPath] withRowAnimation:UITableViewRowAnimationNone];
-                }];
-                [strongSelf.navigationController pushViewController:selectVC animated:YES];
+                dispatch_async(dispatch_get_main_queue(), ^{
+                    [weakSelf showSpeechLanguages:languages error:error forVendor:vendor atIndexPath:indexPath];
+                });
             }];
         }
         else if (indexPath.row == 3) {

@@ -173,16 +173,23 @@
     
     // Start recording
     __weak typeof(self) weakSelf = self;
+    NSTimeInterval startTime = self.startTime;
     [AIBudsAISDK startAIAudioRecordingWithConfig:config 
                         onStartSuccess:^(id<AIBudsAIAudioRecordingSessionConvertible> session) {
-                            __strong typeof(self) strongSelf = weakSelf;
-                            if(!strongSelf)  return;
-                            [AIAudioRecordingContext sharedInstance].currentSession = session;
-                            [strongSelf startDeviceSideAIAudioRecording];
+                              dispatch_async(dispatch_get_main_queue(), ^{
+                                  __strong typeof(self) strongSelf = weakSelf;
+                                  if (!strongSelf.recordButton.selected || strongSelf.startTime != startTime) return;
+                                  [AIAudioRecordingContext sharedInstance].currentSession = session;
+                                  [strongSelf startDeviceSideAIAudioRecording];
+                              });
                           }
                           onStartFailure:^(NSError *error) {
-                              [self handleError:error];
-                              [self stopRecording];
+                              dispatch_async(dispatch_get_main_queue(), ^{
+                                  __strong typeof(self) strongSelf = weakSelf;
+                                  if (!strongSelf.recordButton.selected || strongSelf.startTime != startTime) return;
+                                  [strongSelf handleError:error];
+                                  [strongSelf stopRecording];
+                              });
                           }
                           onTranscript:^(AIBudsStreamSpeechASRModel *transcriptData) {
                               dispatch_async(dispatch_get_main_queue(), ^{
