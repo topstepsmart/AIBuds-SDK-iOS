@@ -55,8 +55,6 @@ AIBuds SDK is a modular framework for discovering, connecting, and interacting w
 | Device maintenance | Firmware OTA, camera OTA, device apps, storage information, and factory reset |
 | Diagnostics | Configurable logging, log export, crash reports, AI Dashboard, and video stabilization |
 
-Starting with `1.0.1-beta.32`, MagicHelper can return an HTML mind map with the final summary. Set `requiresMindMap` to receive an error if the mind map is missing. StarBurst supports text-only summaries.
-
 ## 🚀 Quick Start
 
 ### Requirements
