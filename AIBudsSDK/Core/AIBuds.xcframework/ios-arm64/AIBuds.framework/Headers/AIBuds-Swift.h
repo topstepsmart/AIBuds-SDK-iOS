@@ -1119,6 +1119,10 @@ SWIFT_PROTOCOL_NAMED("DeviceCameraAPI")
 @property (nonatomic, readonly, copy) NSString * _Nullable cameraFirmwareVersion;
 /// Maximum video recording duration (in minutes) allowed by the device.
 @property (nonatomic, readonly, strong) NSNumber * _Nullable maxVideoRecordDuration;
+/// The current AI image resolution mode, or <code>nil</code> if unavailable.
+/// The number represents the raw value of <code>AIBudsAIImageResolutionMode</code>.
+/// In Swift, use <code>aiImageResolutionMode</code>.
+@property (nonatomic, readonly, strong) NSNumber * _Nullable aiImageResolutionModeValue;
 /// Sets the maximum video recording duration.
 /// \param duration The maximum recording duration in minutes.
 ///

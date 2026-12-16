@@ -1,8 +1,8 @@
 # RELEASES
 
-## V1.0.1-beta.32 (Build 20261215001)
+## V1.0.1-beta.33 (Build 20261216001)
 
-**Release date:** 2026-12-15
+**Release date:** 2026-12-16
 
 ### Features
 
@@ -60,6 +60,8 @@
 - Added callbacks that let apps handle requests from compatible ABMate devices to start or stop AI audio recording on site or during a call.
 - Streaming AI summaries can now include an HTML mind map in the final result when the service supports it.
 - Fixed an issue where language validation could ignore differences in language support across speech recognition, simultaneous interpretation, and text translation.
+- Apps can now access the current resolution setting for AI recognition photos on compatible ABMate devices.
+- Exposed additional capabilities of ABMate devices.
 - Improved SDK stability.
 
 ## V1.0.0 (Build 20260824001)

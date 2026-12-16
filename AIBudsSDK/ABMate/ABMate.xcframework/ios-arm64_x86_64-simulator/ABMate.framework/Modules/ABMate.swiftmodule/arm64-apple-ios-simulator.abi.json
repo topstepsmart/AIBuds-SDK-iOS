@@ -12246,14 +12246,42 @@
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/ABMate\/CommManager\/PayloadHandler\/DeviceInfo(设备信息)\/DeviceCapabilitiesPayloadHandler.swift",
       "kind": "IntegerLiteral",
-      "offset": 371,
+      "offset": 498,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/ABMate\/CommManager\/PayloadHandler\/DeviceInfo(设备信息)\/DeviceCapabilitiesPayloadHandler.swift",
       "kind": "IntegerLiteral",
-      "offset": 376,
+      "offset": 503,
+      "length": 1,
+      "value": "7"
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/ABMate\/CommManager\/PayloadHandler\/DeviceInfo(设备信息)\/DeviceCapabilitiesPayloadHandler.swift",
+      "kind": "IntegerLiteral",
+      "offset": 596,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/ABMate\/CommManager\/PayloadHandler\/DeviceInfo(设备信息)\/DeviceCapabilitiesPayloadHandler.swift",
+      "kind": "IntegerLiteral",
+      "offset": 601,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/ABMate\/CommManager\/PayloadHandler\/DeviceInfo(设备信息)\/DeviceCapabilitiesPayloadHandler.swift",
+      "kind": "IntegerLiteral",
+      "offset": 677,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/ABMate\/CommManager\/PayloadHandler\/DeviceInfo(设备信息)\/DeviceCapabilitiesPayloadHandler.swift",
+      "kind": "IntegerLiteral",
+      "offset": 682,
       "length": 1,
       "value": "7"
     },
@@ -14591,14 +14619,14 @@
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/ABMate\/Device(设备)\/Device.swift",
       "kind": "StringLiteral",
-      "offset": 502258,
+      "offset": 502409,
       "length": 77,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/ABMate\/Device(设备)\/Device.swift",
       "kind": "StringLiteral",
-      "offset": 502279,
+      "offset": 502430,
       "length": 3,
       "value": "\" OTA protocol capability is nil, default to use abmate.\""
     },
@@ -15867,21 +15895,21 @@
       "kind": "StringLiteral",
       "offset": 257,
       "length": 15,
-      "value": "\"1.0.1-beta.32\""
+      "value": "\"1.0.1-beta.33\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 388,
       "length": 13,
-      "value": "\"20261215001\""
+      "value": "\"20261216001\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 503,
       "length": 12,
-      "value": "\"2026-12-15\""
+      "value": "\"2026-12-16\""
     }
   ]
 }

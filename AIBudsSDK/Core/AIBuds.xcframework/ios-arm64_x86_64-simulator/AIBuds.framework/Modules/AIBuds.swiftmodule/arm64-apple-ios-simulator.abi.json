@@ -20817,6 +20817,71 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "aiImageResolutionModeValue",
+            "printedName": "aiImageResolutionModeValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.NSNumber?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSNumber",
+                    "printedName": "Foundation.NSNumber",
+                    "usr": "c:objc(cs)NSNumber"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@AIBuds@objc(pl)AIBudsDeviceCameraAPI(py)aiImageResolutionModeValue",
+            "mangledName": "$s6AIBuds15DeviceCameraAPIP26aiImageResolutionModeValueSo8NSNumberCSgvp",
+            "moduleName": "AIBuds",
+            "protocolReq": true,
+            "declAttributes": [
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.NSNumber?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "NSNumber",
+                        "printedName": "Foundation.NSNumber",
+                        "usr": "c:objc(cs)NSNumber"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@AIBuds@objc(pl)AIBudsDeviceCameraAPI(im)aiImageResolutionModeValue",
+                "mangledName": "$s6AIBuds15DeviceCameraAPIP26aiImageResolutionModeValueSo8NSNumberCSgvg",
+                "moduleName": "AIBuds",
+                "genericSig": "<τ_0_0 where τ_0_0 : AIBuds.DeviceCameraAPI>",
+                "sugared_genericSig": "<Self where Self : AIBuds.DeviceCameraAPI>",
+                "protocolReq": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Function",
             "name": "setMaxVideoRecordDuration",
             "printedName": "setMaxVideoRecordDuration(_:completion:)",
@@ -21406,6 +21471,66 @@
             ],
             "reqNewWitnessTableEntry": true,
             "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "aiImageResolutionMode",
+            "printedName": "aiImageResolutionMode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "AIBudsFoundation.AIImageResolutionMode?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AIImageResolutionMode",
+                    "printedName": "AIBudsFoundation.AIImageResolutionMode",
+                    "usr": "c:@M@AIBudsFoundation@E@AIBudsAIImageResolutionMode"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:6AIBuds15DeviceCameraAPIPAAE21aiImageResolutionMode0A10Foundation07AIImagegH0OSgvp",
+            "mangledName": "$s6AIBuds15DeviceCameraAPIPAAE21aiImageResolutionMode0A10Foundation07AIImagegH0OSgvp",
+            "moduleName": "AIBuds",
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "AIBudsFoundation.AIImageResolutionMode?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AIImageResolutionMode",
+                        "printedName": "AIBudsFoundation.AIImageResolutionMode",
+                        "usr": "c:@M@AIBudsFoundation@E@AIBudsAIImageResolutionMode"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:6AIBuds15DeviceCameraAPIPAAE21aiImageResolutionMode0A10Foundation07AIImagegH0OSgvg",
+                "mangledName": "$s6AIBuds15DeviceCameraAPIPAAE21aiImageResolutionMode0A10Foundation07AIImagegH0OSgvg",
+                "moduleName": "AIBuds",
+                "genericSig": "<τ_0_0 where τ_0_0 : AIBuds.DeviceCameraAPI>",
+                "sugared_genericSig": "<Self where Self : AIBuds.DeviceCameraAPI>",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
           }
         ],
         "declKind": "Protocol",
@@ -38917,21 +39042,21 @@
       "kind": "StringLiteral",
       "offset": 257,
       "length": 15,
-      "value": "\"1.0.1-beta.32\""
+      "value": "\"1.0.1-beta.33\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 388,
       "length": 13,
-      "value": "\"20261215001\""
+      "value": "\"20261216001\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 503,
       "length": 12,
-      "value": "\"2026-12-15\""
+      "value": "\"2026-12-16\""
     }
   ]
 }

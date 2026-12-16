@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## V1.0.1-beta.33 build20261216001 (2026-12-16)
+
+- Apps can now access the current resolution setting for AI recognition photos on compatible ABMate devices.
+- Exposed additional capabilities of ABMate devices.
+
 ## V1.0.1-beta.32 build20261215001 (2026-12-15)
 
 - Added callbacks that let apps handle requests from compatible ABMate devices to start or stop AI audio recording on site or during a call.

@@ -4724,6 +4724,335 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "supportsAudioRecording",
+            "printedName": "supportsAudioRecording",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsDeviceCapabilities(py)supportsAudioRecording",
+            "mangledName": "$s16AIBudsFoundation18DeviceCapabilitiesC22supportsAudioRecordingSbvp",
+            "moduleName": "AIBudsFoundation",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsDeviceCapabilities(im)supportsAudioRecording",
+                "mangledName": "$s16AIBudsFoundation18DeviceCapabilitiesC22supportsAudioRecordingSbvg",
+                "moduleName": "AIBudsFoundation",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "supportsMotionGaming",
+            "printedName": "supportsMotionGaming",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsDeviceCapabilities(py)supportsMotionGaming",
+            "mangledName": "$s16AIBudsFoundation18DeviceCapabilitiesC20supportsMotionGamingSbvp",
+            "moduleName": "AIBudsFoundation",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsDeviceCapabilities(im)supportsMotionGaming",
+                "mangledName": "$s16AIBudsFoundation18DeviceCapabilitiesC20supportsMotionGamingSbvg",
+                "moduleName": "AIBudsFoundation",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "supportsDoubaoKeyProvisioning",
+            "printedName": "supportsDoubaoKeyProvisioning",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsDeviceCapabilities(py)supportsDoubaoKeyProvisioning",
+            "mangledName": "$s16AIBudsFoundation18DeviceCapabilitiesC29supportsDoubaoKeyProvisioningSbvp",
+            "moduleName": "AIBudsFoundation",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsDeviceCapabilities(im)supportsDoubaoKeyProvisioning",
+                "mangledName": "$s16AIBudsFoundation18DeviceCapabilitiesC29supportsDoubaoKeyProvisioningSbvg",
+                "moduleName": "AIBudsFoundation",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "supportsSerialNumber",
+            "printedName": "supportsSerialNumber",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsDeviceCapabilities(py)supportsSerialNumber",
+            "mangledName": "$s16AIBudsFoundation18DeviceCapabilitiesC20supportsSerialNumberSbvp",
+            "moduleName": "AIBudsFoundation",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsDeviceCapabilities(im)supportsSerialNumber",
+                "mangledName": "$s16AIBudsFoundation18DeviceCapabilitiesC20supportsSerialNumberSbvg",
+                "moduleName": "AIBudsFoundation",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "recommendsFactoryResetOnUnbind",
+            "printedName": "recommendsFactoryResetOnUnbind",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsDeviceCapabilities(py)recommendsFactoryResetOnUnbind",
+            "mangledName": "$s16AIBudsFoundation18DeviceCapabilitiesC30recommendsFactoryResetOnUnbindSbvp",
+            "moduleName": "AIBudsFoundation",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsDeviceCapabilities(im)recommendsFactoryResetOnUnbind",
+                "mangledName": "$s16AIBudsFoundation18DeviceCapabilitiesC30recommendsFactoryResetOnUnbindSbvg",
+                "moduleName": "AIBudsFoundation",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "streamsAIChatAudioImmediately",
+            "printedName": "streamsAIChatAudioImmediately",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsDeviceCapabilities(py)streamsAIChatAudioImmediately",
+            "mangledName": "$s16AIBudsFoundation18DeviceCapabilitiesC29streamsAIChatAudioImmediatelySbvp",
+            "moduleName": "AIBudsFoundation",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsDeviceCapabilities(im)streamsAIChatAudioImmediately",
+                "mangledName": "$s16AIBudsFoundation18DeviceCapabilitiesC29streamsAIChatAudioImmediatelySbvg",
+                "moduleName": "AIBudsFoundation",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hasStorage",
+            "printedName": "hasStorage",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsDeviceCapabilities(py)hasStorage",
+            "mangledName": "$s16AIBudsFoundation18DeviceCapabilitiesC10hasStorageSbvp",
+            "moduleName": "AIBudsFoundation",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsDeviceCapabilities(im)hasStorage",
+                "mangledName": "$s16AIBudsFoundation18DeviceCapabilitiesC10hasStorageSbvg",
+                "moduleName": "AIBudsFoundation",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(normalizedBitField:)",
@@ -77269,155 +77598,302 @@
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "IntegerLiteral",
+      "offset": 789,
+      "length": 1,
+      "value": "9"
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "IntegerLiteral",
+      "offset": 825,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "IntegerLiteral",
+      "offset": 871,
+      "length": 2,
+      "value": "11"
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "IntegerLiteral",
+      "offset": 908,
+      "length": 2,
+      "value": "12"
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "IntegerLiteral",
+      "offset": 953,
+      "length": 2,
+      "value": "13"
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1007,
+      "length": 2,
+      "value": "14"
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1039,
+      "length": 2,
+      "value": "15"
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 3105,
+      "offset": 4580,
       "length": 5,
       "value": "\"TWS\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 3139,
+      "offset": 4614,
       "length": 15,
       "value": "\"Spatial Audio\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 3192,
+      "offset": 4667,
       "length": 12,
       "value": "\"Multipoint\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 3240,
+      "offset": 4715,
       "length": 5,
       "value": "\"ANC\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 3274,
+      "offset": 4749,
       "length": 27,
       "value": "\"On-Device Voice Assistant\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 3349,
+      "offset": 4824,
       "length": 13,
       "value": "\"Bass Engine\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 3398,
+      "offset": 4873,
       "length": 16,
       "value": "\"Live Streaming\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 3453,
+      "offset": 4928,
       "length": 14,
       "value": "\"Ximalaya App\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 3504,
+      "offset": 4979,
       "length": 32,
       "value": "\"Factory Test Prompt Tone Chirp\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 3699,
+      "offset": 5063,
+      "length": 17,
+      "value": "\"Audio Recording\""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "StringLiteral",
+      "offset": 5120,
+      "length": 15,
+      "value": "\"Motion Gaming\""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "StringLiteral",
+      "offset": 5173,
+      "length": 25,
+      "value": "\"Doubao Key Provisioning\""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "StringLiteral",
+      "offset": 5245,
+      "length": 15,
+      "value": "\"Serial Number\""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "StringLiteral",
+      "offset": 5298,
+      "length": 37,
+      "value": "\"Factory Reset Recommended on Unbind\""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "StringLiteral",
+      "offset": 5383,
+      "length": 35,
+      "value": "\"Immediate AI Chat Audio Streaming\""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "StringLiteral",
+      "offset": 5465,
+      "length": 9,
+      "value": "\"Storage\""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "StringLiteral",
+      "offset": 5613,
       "length": 6,
       "value": "\"None\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 3741,
+      "offset": 5655,
       "length": 4,
       "value": "\", \""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 3951,
+      "offset": 5865,
       "length": 5,
       "value": "\"TWS\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 3985,
+      "offset": 5899,
       "length": 14,
       "value": "\"空间音频\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 4037,
+      "offset": 5951,
       "length": 14,
       "value": "\"多点连接\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 4087,
+      "offset": 6001,
       "length": 14,
       "value": "\"主动降噪\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 4130,
+      "offset": 6044,
       "length": 23,
       "value": "\"设备端语音助手\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 4201,
+      "offset": 6115,
       "length": 14,
       "value": "\"低音引擎\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 4251,
+      "offset": 6165,
       "length": 8,
       "value": "\"直播\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 4298,
+      "offset": 6212,
       "length": 18,
       "value": "\"喜马拉雅 App\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 4353,
+      "offset": 6267,
       "length": 35,
       "value": "\"支持工厂测试提示音 chirp\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 4551,
+      "offset": 6354,
+      "length": 8,
+      "value": "\"录音\""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "StringLiteral",
+      "offset": 6402,
+      "length": 14,
+      "value": "\"体感游戏\""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "StringLiteral",
+      "offset": 6454,
+      "length": 20,
+      "value": "\"豆包密钥配置\""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "StringLiteral",
+      "offset": 6521,
+      "length": 11,
+      "value": "\"序列号\""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "StringLiteral",
+      "offset": 6570,
+      "length": 35,
+      "value": "\"解绑时建议恢复出厂设置\""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "StringLiteral",
+      "offset": 6653,
+      "length": 48,
+      "value": "\"设备端发起 AI 对话时立即推送音频\""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "StringLiteral",
+      "offset": 6748,
+      "length": 8,
+      "value": "\"存储\""
+    },
+    {
+      "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
+      "kind": "StringLiteral",
+      "offset": 6895,
       "length": 5,
       "value": "\"无\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/DeviceInfo(设备信息)\/DeviceCapabilities.swift",
       "kind": "StringLiteral",
-      "offset": 4592,
+      "offset": 6936,
       "length": 4,
       "value": "\", \""
     },
@@ -82872,21 +83348,21 @@
       "kind": "StringLiteral",
       "offset": 257,
       "length": 15,
-      "value": "\"1.0.1-beta.32\""
+      "value": "\"1.0.1-beta.33\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 388,
       "length": 13,
-      "value": "\"20261215001\""
+      "value": "\"20261216001\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 503,
       "length": 12,
-      "value": "\"2026-12-15\""
+      "value": "\"2026-12-16\""
     }
   ]
 }

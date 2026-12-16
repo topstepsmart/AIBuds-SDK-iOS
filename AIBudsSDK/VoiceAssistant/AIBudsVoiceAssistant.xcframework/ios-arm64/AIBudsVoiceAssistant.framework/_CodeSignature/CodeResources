@@ -10,11 +10,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		jV387J/1XMOCqEFZSHhGYOEATb8=
+		BKNnXL8qeajYP5eoy/ItYP8rPUw=
 		</data>
 		<key>Modules/AIBudsVoiceAssistant.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		pCk6QMfayoQRSj00gxhqe5eTgMg=
+		zCFfhD3W8fnmfGcozL2V/Q0jKWQ=
 		</data>
 		<key>Modules/AIBudsVoiceAssistant.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>Modules/AIBudsVoiceAssistant.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		nFqjZITpP697skX2a/WgteoFKFs=
+		n0uCo3DorXqwaOKTklr41Kdwwmk=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -50,7 +50,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FZBgXi0qAF/9thhhB7VpVwoiYXicd3xvwwMENx+FeVg=
+			097m2SAzaps2Tk5H8wTz7k14mFfxNHViW1I1bvbHVGE=
 			</data>
 		</dict>
 		<key>Modules/AIBudsVoiceAssistant.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -78,7 +78,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/QcwZpy/ZE9adXJab3hmABtJ26O/06Tg3UqkXeiBUkk=
+			o8KLcuNAyeAoPHRW2YIZ/7UVHpwweRN4H5W1olZbLt8=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
