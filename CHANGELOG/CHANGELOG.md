@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.0.1-beta.34 build20261217001 (2026-12-17)
+
+- Apps can now query the current video recording orientation on compatible ABMate devices and check whether the device supports switching between portrait and landscape.
+
 ## V1.0.1-beta.33 build20261216001 (2026-12-16)
 
 - Apps can now access the current resolution setting for AI recognition photos on compatible ABMate devices.

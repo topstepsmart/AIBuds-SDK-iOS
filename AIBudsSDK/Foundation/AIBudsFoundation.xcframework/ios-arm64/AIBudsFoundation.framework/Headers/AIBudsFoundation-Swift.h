@@ -1791,6 +1791,8 @@ SWIFT_CLASS_NAMED("VideoRecordDirectionInfoModel")
 @property (nonatomic, readonly) BOOL isDirectionSwitchSupported;
 /// Current video record direction
 @property (nonatomic, readonly) enum AIBudsVideoRecordDirection currentDirection;
+- (BOOL)isEqual:(id _Nullable)object SWIFT_WARN_UNUSED_RESULT;
+@property (nonatomic, readonly) NSUInteger hash;
 @property (nonatomic, readonly, copy) NSString * _Nonnull description;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");

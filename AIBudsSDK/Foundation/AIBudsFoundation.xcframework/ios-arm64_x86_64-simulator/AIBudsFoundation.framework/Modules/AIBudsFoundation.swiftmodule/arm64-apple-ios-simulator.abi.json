@@ -12839,6 +12839,96 @@
             "init_kind": "Designated"
           },
           {
+            "kind": "Function",
+            "name": "isEqual",
+            "printedName": "isEqual(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Any?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsVideoRecordDirectionInfoModel(im)isEqual:",
+            "mangledName": "$s16AIBudsFoundation29VideoRecordDirectionInfoModelC7isEqualySbypSgF",
+            "moduleName": "AIBudsFoundation",
+            "overriding": true,
+            "objc_name": "isEqual:",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "Override",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hash",
+            "printedName": "hash",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsVideoRecordDirectionInfoModel(py)hash",
+            "mangledName": "$s16AIBudsFoundation29VideoRecordDirectionInfoModelC4hashSivp",
+            "moduleName": "AIBudsFoundation",
+            "overriding": true,
+            "objc_name": "hash",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "Override",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@AIBudsFoundation@objc(cs)AIBudsVideoRecordDirectionInfoModel(im)hash",
+                "mangledName": "$s16AIBudsFoundation29VideoRecordDirectionInfoModelC4hashSivg",
+                "moduleName": "AIBudsFoundation",
+                "overriding": true,
+                "objc_name": "hash",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Var",
             "name": "description",
             "printedName": "description",
@@ -78789,35 +78879,35 @@
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/VideoRecordDirection(视频录制方向)\/VideoRecordDirectionInfoModel.swift",
       "kind": "StringLiteral",
-      "offset": 889,
+      "offset": 1387,
       "length": 135,
       "value": "\"[VideoRecordDirectionInfo] isDirectionSwitchSupported=\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/VideoRecordDirection(视频录制方向)\/VideoRecordDirectionInfoModel.swift",
       "kind": "StringLiteral",
-      "offset": 975,
+      "offset": 1473,
       "length": 3,
       "value": "\"Y\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/VideoRecordDirection(视频录制方向)\/VideoRecordDirectionInfoModel.swift",
       "kind": "StringLiteral",
-      "offset": 981,
+      "offset": 1479,
       "length": 3,
       "value": "\"N\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/VideoRecordDirection(视频录制方向)\/VideoRecordDirectionInfoModel.swift",
       "kind": "StringLiteral",
-      "offset": 985,
+      "offset": 1483,
       "length": 1,
       "value": "\", currentDirection=\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/AIBudsFoundation\/DataModels(数据模型)\/VideoRecordDirection(视频录制方向)\/VideoRecordDirectionInfoModel.swift",
       "kind": "StringLiteral",
-      "offset": 1023,
+      "offset": 1521,
       "length": 1,
       "value": "\"\""
     },
@@ -83348,21 +83438,21 @@
       "kind": "StringLiteral",
       "offset": 257,
       "length": 15,
-      "value": "\"1.0.1-beta.33\""
+      "value": "\"1.0.1-beta.34\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 388,
       "length": 13,
-      "value": "\"20261216001\""
+      "value": "\"20261217001\""
     },
     {
       "filePath": "\/Users\/Shared\/catalina\/mygithub\/AIBudsSDK\/SDKBuildInfo\/SDK_Build_Info.swift",
       "kind": "StringLiteral",
       "offset": 503,
       "length": 12,
-      "value": "\"2026-12-16\""
+      "value": "\"2026-12-17\""
     }
   ]
 }

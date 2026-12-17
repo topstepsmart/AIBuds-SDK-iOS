@@ -1109,6 +1109,7 @@ SWIFT_PROTOCOL_NAMED("DeviceBeaconConvertible")
 @property (nonatomic, readonly, copy) NSData * _Nullable data;
 @end
 
+@class AIBudsVideoRecordDirectionInfoModel;
 SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsAIImageResolutionMode)
 SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsVideoRecordDirection)
 SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsCaptureMode)
@@ -1123,6 +1124,9 @@ SWIFT_PROTOCOL_NAMED("DeviceCameraAPI")
 /// The number represents the raw value of <code>AIBudsAIImageResolutionMode</code>.
 /// In Swift, use <code>aiImageResolutionMode</code>.
 @property (nonatomic, readonly, strong) NSNumber * _Nullable aiImageResolutionModeValue;
+/// The current video recording direction and whether the device supports
+/// switching directions, or <code>nil</code> if unavailable.
+@property (nonatomic, readonly, strong) AIBudsVideoRecordDirectionInfoModel * _Nullable videoRecordDirectionInfo;
 /// Sets the maximum video recording duration.
 /// \param duration The maximum recording duration in minutes.
 ///
@@ -1143,6 +1147,18 @@ SWIFT_PROTOCOL_NAMED("DeviceCameraAPI")
 /// \param completion Returns success after a valid device response, or an error on failure.
 ///
 - (void)setAIImageResolutionMode:(enum AIBudsAIImageResolutionMode)mode completion:(AIBudsCompletionHandler _Nullable)completion;
+/// Queries the device’s video recording direction information.
+/// \param completion A closure that is called when the query completes.
+/// <ul>
+///   <li>
+///     success: <code>true</code> if the query succeeded and <code>videoRecordDirectionInfo</code> is available.
+///   </li>
+///   <li>
+///     error: An <code>NSError</code> describing the failure, or <code>nil</code> if the query succeeded.
+///   </li>
+/// </ul>
+///
+- (void)requestQueryVideoRecordDirectionInfoWithCompletion:(AIBudsCompletionHandler _Nullable)completion;
 /// Sets the video recording direction.
 /// Devices without portrait support may return landscape even when portrait is requested.
 /// Success means a valid response was received; the cached direction follows the device response.
@@ -1442,7 +1458,6 @@ SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsMusicPlaySource)
 @class AIBudsColorLensInfoModel;
 SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsAIChatAudioChannel)
 SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsTimeFormat)
-@class AIBudsVideoRecordDirectionInfoModel;
 SWIFT_ENUM_FWD_DECL(NSInteger, AIBudsWearStatus)
 /// The delegate protocol for Device
 SWIFT_PROTOCOL_NAMED("DeviceDelegate")

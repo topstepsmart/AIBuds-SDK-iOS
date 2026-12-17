@@ -511,8 +511,10 @@ extension Foundation::NSNotification.Foundation::Name {
   @objc var cameraFirmwareVersion: Swift::String? { get }
   @objc var maxVideoRecordDuration: Foundation::NSNumber? { get }
   @objc var aiImageResolutionModeValue: Foundation::NSNumber? { get }
+  @objc var videoRecordDirectionInfo: AIBudsFoundation::VideoRecordDirectionInfoModel? { get }
   @objc(setMaxVideoRecordDuration:completion:) func setMaxVideoRecordDuration(_ duration: Swift::Int, completion: AIBuds::AIBudsCompletionHandler?)
   @objc(setAIImageResolutionMode:completion:) func setAIImageResolutionMode(_ mode: AIBudsFoundation::AIImageResolutionMode, completion: AIBuds::AIBudsCompletionHandler?)
+  @objc(requestQueryVideoRecordDirectionInfoWithCompletion:) func requestQueryVideoRecordDirectionInfo(_ completion: AIBuds::AIBudsCompletionHandler?)
   @objc(setVideoRecordDirection:completion:) func setVideoRecordDirection(_ direction: AIBudsFoundation::VideoRecordDirection, completion: AIBuds::AIBudsCompletionHandler?)
   @objc(requestPhotoTakingWithCaptureMode:completion:) func requestPhotoTaking(withCaptureMode mode: AIBudsFoundation::CaptureMode, completion: AIBuds::AIBudsStatusCodeCompletionHandler?)
   @objc(requestStopPhotoTakingWithCompletion:) func requestStopPhotoTaking(_ completion: AIBuds::AIBudsStatusCodeCompletionHandler?)

@@ -10,11 +10,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		duGA+UayTH+cHnCQxD4p9JM6Wro=
+		UeZRszPC/Hlp6t027fyzMtgtdz0=
 		</data>
 		<key>Modules/ABMate.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		+Yuw4G4og7sLJiamBU4Oh6T8+Ms=
+		R68SWNPMFWMmZF+Wzt/PPkVIuvQ=
 		</data>
 		<key>Modules/ABMate.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>Modules/ABMate.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		+Yuw4G4og7sLJiamBU4Oh6T8+Ms=
+		R68SWNPMFWMmZF+Wzt/PPkVIuvQ=
 		</data>
 		<key>Modules/ABMate.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -62,7 +62,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			EF8CQnujrTPJaTa6Fy70WYsNBL2mJOuYrE91obxXBjE=
+			9EUE+ulb0f3AZAtyJ7ublo5wfb6AU+QHLvF828G48LI=
 			</data>
 		</dict>
 		<key>Modules/ABMate.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -90,7 +90,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			EF8CQnujrTPJaTa6Fy70WYsNBL2mJOuYrE91obxXBjE=
+			9EUE+ulb0f3AZAtyJ7ublo5wfb6AU+QHLvF828G48LI=
 			</data>
 		</dict>
 		<key>Modules/ABMate.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
