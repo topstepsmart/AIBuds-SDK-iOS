@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.0.1-beta.36 build20261217003 (2026-12-17)
+
+- Improved compatibility with dual-battery ABMate glasses.
+
 ## V1.0.1-beta.35 build20261217002 (2026-12-17)
 
 - **Breaking change:** Removed `DeviceCameraAPI.requestQueryVideoRecordDirectionInfo(_:)` (Objective-C: `requestQueryVideoRecordDirectionInfoWithCompletion:`). Read `videoRecordDirectionInfo` when the device is ready and use `device(_:didVideoRecordDirectionInfoChanged:)` for subsequent updates. The property may be `nil` if the information is unavailable.
