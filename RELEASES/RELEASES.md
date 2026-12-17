@@ -64,7 +64,7 @@
 - Exposed additional capabilities of ABMate devices.
 - Apps can now read the current video recording orientation on compatible ABMate devices and check whether the device supports switching between portrait and landscape.
 - **Breaking change:** Removed the `requestQueryVideoRecordDirectionInfo(_:)` method introduced in beta.34. Apps that used it should read `videoRecordDirectionInfo` when the device is ready and listen for orientation changes.
-- Improved compatibility with dual-battery ABMate glasses.
+- Improved compatibility with battery data formats used by dual-battery ABMate glasses.
 - Improved SDK stability.
 
 ## V1.0.0 (Build 20260824001)
