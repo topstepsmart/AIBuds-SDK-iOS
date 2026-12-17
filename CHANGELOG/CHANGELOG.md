@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.0.1-beta.35 build20261217002 (2026-12-17)
+
+- **Breaking change:** Removed `DeviceCameraAPI.requestQueryVideoRecordDirectionInfo(_:)` (Objective-C: `requestQueryVideoRecordDirectionInfoWithCompletion:`). Read `videoRecordDirectionInfo` when the device is ready and use `device(_:didVideoRecordDirectionInfoChanged:)` for subsequent updates. The property may be `nil` if the information is unavailable.
+
 ## V1.0.1-beta.34 build20261217001 (2026-12-17)
 
 - Apps can now query the current video recording orientation on compatible ABMate devices and check whether the device supports switching between portrait and landscape.

@@ -1147,18 +1147,6 @@ SWIFT_PROTOCOL_NAMED("DeviceCameraAPI")
 /// \param completion Returns success after a valid device response, or an error on failure.
 ///
 - (void)setAIImageResolutionMode:(enum AIBudsAIImageResolutionMode)mode completion:(AIBudsCompletionHandler _Nullable)completion;
-/// Queries the device’s video recording direction information.
-/// \param completion A closure that is called when the query completes.
-/// <ul>
-///   <li>
-///     success: <code>true</code> if the query succeeded and <code>videoRecordDirectionInfo</code> is available.
-///   </li>
-///   <li>
-///     error: An <code>NSError</code> describing the failure, or <code>nil</code> if the query succeeded.
-///   </li>
-/// </ul>
-///
-- (void)requestQueryVideoRecordDirectionInfoWithCompletion:(AIBudsCompletionHandler _Nullable)completion;
 /// Sets the video recording direction.
 /// Devices without portrait support may return landscape even when portrait is requested.
 /// Success means a valid response was received; the cached direction follows the device response.
