@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		PkjrsIiS6MSSUv4pa2u/R1ltlzA=
+		sggqwugSarDuwz8biwPwMNQ8Xlo=
 		</data>
 		<key>Modules/AIBudsCrashReporter.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		XbiN1AhQap26tgEnZFhZ+MIhSWU=
+		JPxdcGyhv+dwei4LSkf73lIF4hk=
 		</data>
 		<key>Modules/AIBudsCrashReporter.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>Modules/AIBudsCrashReporter.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		bQyhc49ycbwlgZZP033xay2rxFg=
+		Ib/6LDEgPTE8ISCuOp/xmN+ISjE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -61,7 +61,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			a6Hj0x9XMxRk3dAu9ASvuahEON+r8CBNw3EgMMa2Xmg=
+			mqWU3ixLhGY26UhtdvwFLCSRorIVG/TT0vYtVoPBUjg=
 			</data>
 		</dict>
 		<key>Modules/AIBudsCrashReporter.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -89,7 +89,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			DMtwS7PY5N4PfP0mUUaTAwBsGINKpZsTnNGcsSYH3o4=
+			f6vl1RcyHs4c4KemNVnsyID65ZNCxgx4AbIGGKJ6+48=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

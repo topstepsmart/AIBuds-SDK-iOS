@@ -1,8 +1,8 @@
 # RELEASES
 
-## V1.0.1-beta.36 (Build 20261217003)
+## V1.0.1-beta.37 (Build 20261218001)
 
-**Release date:** 2026-12-17
+**Release date:** 2026-12-18
 
 ### Features
 
@@ -64,6 +64,7 @@
 - Exposed additional capabilities of ABMate devices.
 - Apps can now read the current video recording orientation on compatible ABMate devices and check whether the device supports switching between portrait and landscape.
 - **Breaking change:** Removed the `requestQueryVideoRecordDirectionInfo(_:)` method introduced in beta.34. Apps that used it should read `videoRecordDirectionInfo` when the device is ready and listen for orientation changes.
+- Bump MagicHelper SDK to 2.15.0.
 - Improved compatibility with battery data formats used by dual-battery ABMate glasses.
 - Improved SDK stability.
 
