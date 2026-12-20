@@ -19,8 +19,7 @@ Connect smart glasses, earbuds, speakers, watches, badges, and other AI devices 
 <a href="./RELEASES/RELEASES.md" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Released-2026.08.24-10b981" alt="Released 2026.08.24" /></a>
 
 <a href="https://github.com/topstepsmart/AIBuds-SDK-iOS/commits" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/topstepsmart/AIBuds-SDK-iOS" alt="Last commit" /></a>
-[![SDK license: Proprietary](https://img.shields.io/badge/SDK-Proprietary-475569)](./LICENSE)
-[![Demo license: MIT](https://img.shields.io/badge/Demo-MIT-10b981)](./AIBudsSDK-Demo/LICENSE)
+[![License: Proprietary](https://img.shields.io/badge/License-Proprietary-10b981)](./LICENSE)
 <a href="https://deepwiki.com/topstepsmart/AIBuds-SDK-iOS" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Ask-DeepWiki-7c3aed?logo=readthedocs&logoColor=white" alt="Ask DeepWiki" /></a>
 
 [Get Started](#-quick-start) · <a href="https://docs-aibuds.github.io/" target="_blank" rel="noopener noreferrer">Documentation</a> · <a href="https://docs-aibuds.github.io/api-reference" target="_blank" rel="noopener noreferrer">API Reference</a> · <a href="./CHANGELOG/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog</a> · <a href="./RELEASES/RELEASES.md" target="_blank" rel="noopener noreferrer">Releases</a>
