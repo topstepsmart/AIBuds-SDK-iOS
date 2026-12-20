@@ -1,21 +1,80 @@
-MIT License
+AIBuds SDK License Agreement
 
-Copyright (c) 2026 pcjbird
+Copyright (c) 2026 pcjbird. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Scope
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+This agreement covers the proprietary AIBuds SDK for iOS binaries, public
+headers, module interfaces, integration files and accompanying documentation
+distributed under this agreement (the "SDK"). "You" means the individual or
+organization exercising the rights granted here.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+The original sample code and project files in AIBudsSDK-Demo are licensed
+separately under the MIT License in AIBudsSDK-Demo/LICENSE. That license does
+not extend to the SDK linked by the demo. Separately licensed materials,
+including the Flutter plugin and third-party components, retain their own
+terms. This agreement does not change rights granted for copies previously
+distributed under other licenses.
+
+2. Integration and application distribution
+
+Subject to this agreement, the copyright holder grants you a non-exclusive,
+worldwide, royalty-free license to:
+
+- Download, copy and use the SDK to develop, build, test, maintain and
+  support your applications using the SDK's public interfaces.
+- Distribute the required SDK binaries as an integrated part of your free
+  or commercial applications, including through app stores, and allow end
+  users to run the SDK as part of those applications.
+
+You may perform normal build and distribution steps, including linking,
+architecture selection, stripping and code signing. Preserve copyright and
+license notices and include applicable third-party notices with your
+application. You may not otherwise modify the SDK or redistribute it as a
+standalone product, library or development kit. All other rights are reserved.
+
+3. Reverse engineering and other restrictions
+
+Subject to Section 5, you may not perform, direct or enable any of the
+following activities, whether manually, through AI or with other tools:
+
+- Reverse engineer, decompile, disassemble or reconstruct the SDK.
+- Analyze binaries, inspect memory, hook functions, trace execution or
+  examine communications to uncover non-public implementation details,
+  proprietary algorithms, undocumented interfaces or private protocols.
+- Bypass security controls, license checks or technical protections.
+- Use information obtained through prohibited activities to reproduce the
+  SDK or build a substitute implementation.
+
+4. AI agents and model training
+
+You may use AI agents, coding assistants and similar services with the SDK
+solely to assist with the integration activities allowed in Section 2.
+They may consult public documentation, public API declarations and examples,
+configure dependencies, generate application code and tests, and troubleshoot
+integration issues using build diagnostics, logs and documented behavior.
+
+You may not use or supply the SDK as training, fine-tuning or model
+improvement material, or permit a provider to reuse it for those purposes.
+You are responsible for ensuring that agents, tools and service providers
+acting on your behalf comply with this agreement.
+
+This section does not limit your application's use of the SDK's documented
+AI features or impose restrictions on independently licensed demo code.
+
+5. Mandatory exceptions and third-party rights
+
+No provision of this agreement limits rights that applicable law does not
+allow you to waive or restrict, or rights granted by applicable third-party
+licenses. In particular, where the GNU LGPL applies to a combined work,
+nothing here restricts modification of the covered library portions or
+reverse engineering to debug those modifications.
+
+6. Disclaimer and limitation of liability
+
+To the extent permitted by applicable law, the SDK is provided "as is",
+without express or implied warranties, including merchantability, fitness
+for a particular purpose and non-infringement. To the extent permitted by
+applicable law, the copyright holder and contributors are not liable for
+claims, damages or other liability arising from use or distribution of
+the SDK, whether in contract, tort or otherwise.

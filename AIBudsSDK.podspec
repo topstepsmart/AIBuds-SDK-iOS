@@ -12,7 +12,7 @@ Pod::Spec.new do |s|
   
   # Metadata
   s.homepage     = "https://github.com/topstepsmart/AIBuds-SDK-iOS"
-  s.license      = { :type => "MIT", :file => "LICENSE" }
+  s.license      = { :type => "Proprietary", :file => "LICENSE" }
   s.author       = { "pcjbird" => "pcjbird@hotmail.com" }
   s.platform     = :ios, "15.0"
   s.source       = { :git => "https://github.com/topstepsmart/AIBuds-SDK-iOS.git", :tag => s.version.to_s }
