@@ -6,43 +6,43 @@
 	<dict>
 		<key>Headers/AIBudsVoiceAssistant-Swift.h</key>
 		<data>
-		z8qfwXyz8PtOPHPyaGzNzbrAJgU=
+		6ReJfW0ltFQCecHFWQArTIyEbJE=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		SCa8Keo6KQCXe5UxwMGV7k/zELM=
+		lXWFJlRj/cIo1xymgiPTZC4RoaQ=
 		</data>
 		<key>Modules/AIBudsVoiceAssistant.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		Ip23uAZ02ecZT78UxG01zQZ1WmM=
+		wILGTnGiwG1ZQfF+TgjGX8AxPkE=
 		</data>
 		<key>Modules/AIBudsVoiceAssistant.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		izzj8mOSj+AC6vqnf2gBNE7haN8=
+		rlFENEsuOzkGPDR9OyYSxnzdAI4=
 		</data>
 		<key>Modules/AIBudsVoiceAssistant.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		5hjkW3XYonBuCeu6Ki9YpBymz/M=
+		ni7r+ILfwmvc3O/TnIgx764Ekho=
 		</data>
 		<key>Modules/AIBudsVoiceAssistant.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		izzj8mOSj+AC6vqnf2gBNE7haN8=
+		rlFENEsuOzkGPDR9OyYSxnzdAI4=
 		</data>
 		<key>Modules/AIBudsVoiceAssistant.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		Ip23uAZ02ecZT78UxG01zQZ1WmM=
+		wILGTnGiwG1ZQfF+TgjGX8AxPkE=
 		</data>
 		<key>Modules/AIBudsVoiceAssistant.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		rgnllGPVnsi9brXQgYxbPV7nrWQ=
+		7Qx3Ru3wwZY4F96xsBBcatjUZio=
 		</data>
 		<key>Modules/AIBudsVoiceAssistant.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		2t8oLAbA93c295LzU6dln1VrIZE=
+		I/kalI2+s6cYzbs03lopne+Qy5I=
 		</data>
 		<key>Modules/AIBudsVoiceAssistant.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		rgnllGPVnsi9brXQgYxbPV7nrWQ=
+		7Qx3Ru3wwZY4F96xsBBcatjUZio=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -55,63 +55,63 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZTfkGUuKNSDXewRtJFycAYJh7Q52NFh46tUwUXvS1Ag=
+			ZBqTYKAvzK+Bi2wGFD43Xbv9WcTqEQFhhlzOPLdeQk0=
 			</data>
 		</dict>
 		<key>Modules/AIBudsVoiceAssistant.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ytnqHQOIvjtxXWIkuyOl5giN/It1WO6Z4H+f45SpCmU=
+			DCef/AM8zKcz1JP/gJHprnLrmNlVaOOre2r7e4qDz8A=
 			</data>
 		</dict>
 		<key>Modules/AIBudsVoiceAssistant.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nAx5Xk9yCoyb6R4imZkHj2Gmq9JE42m+ExaNHBrzit8=
+			yFjc8OSUnffe5GDlzDz1dXtJUtJ5/ATezDkg80iTIfk=
 			</data>
 		</dict>
 		<key>Modules/AIBudsVoiceAssistant.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8sD/Lce00KsBX3dh5k5vp3rE8xRGqK5QdX9e2Q3E1Dc=
+			6WNpGpln4c3OTeowh9F6cO02nGMc2YDR9HyMIGgYs+o=
 			</data>
 		</dict>
 		<key>Modules/AIBudsVoiceAssistant.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nAx5Xk9yCoyb6R4imZkHj2Gmq9JE42m+ExaNHBrzit8=
+			yFjc8OSUnffe5GDlzDz1dXtJUtJ5/ATezDkg80iTIfk=
 			</data>
 		</dict>
 		<key>Modules/AIBudsVoiceAssistant.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ytnqHQOIvjtxXWIkuyOl5giN/It1WO6Z4H+f45SpCmU=
+			DCef/AM8zKcz1JP/gJHprnLrmNlVaOOre2r7e4qDz8A=
 			</data>
 		</dict>
 		<key>Modules/AIBudsVoiceAssistant.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			immhTugTlcD+MU+9vyrsa+na1wghcNimmVF+Ic1mR1I=
+			UksKYnb4Ks9zx+FsmXLKRsNIJEP0Wse4zWip7TSEZZM=
 			</data>
 		</dict>
 		<key>Modules/AIBudsVoiceAssistant.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ClREi1RTTMxUQQdQpMzdyZ2WQaycTQfxYUeAoF+836w=
+			8d+fTqlFTjYGs+VJGgxFDN28TKiL3xBqJg7p3LFSfmA=
 			</data>
 		</dict>
 		<key>Modules/AIBudsVoiceAssistant.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			immhTugTlcD+MU+9vyrsa+na1wghcNimmVF+Ic1mR1I=
+			UksKYnb4Ks9zx+FsmXLKRsNIJEP0Wse4zWip7TSEZZM=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

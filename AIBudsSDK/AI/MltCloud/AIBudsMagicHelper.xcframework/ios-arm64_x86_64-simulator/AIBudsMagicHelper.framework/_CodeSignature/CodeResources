@@ -6,43 +6,43 @@
 	<dict>
 		<key>Headers/AIBudsMagicHelper-Swift.h</key>
 		<data>
-		C5vQ11jvBZQVudCcSNJ5D8nQgSM=
+		nRYczFEcZzI8NFw5+V33eMS9BaY=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		NkQJKONAfOoZT3pNT7bs+W/wEP0=
+		xgR+umlu2q+prFgdKQSB/wCo7oU=
 		</data>
 		<key>Modules/AIBudsMagicHelper.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		1kJGuG/V8+uFKcL1TuqSLbc88ko=
+		RyO5ECdDXOyyC4uRzT6yicGPuds=
 		</data>
 		<key>Modules/AIBudsMagicHelper.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		ZJTRqTAkTXeOUMQsJ4GNuRU1iRE=
+		4Ep6TQoK+KI2QbWhDqbgQy8Cfq0=
 		</data>
 		<key>Modules/AIBudsMagicHelper.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		kwZsDqvwkF6FHg6LGs3FyTb47yU=
+		Td9shAZqk5fSwmVidQU+AY4GUsg=
 		</data>
 		<key>Modules/AIBudsMagicHelper.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		ZJTRqTAkTXeOUMQsJ4GNuRU1iRE=
+		4Ep6TQoK+KI2QbWhDqbgQy8Cfq0=
 		</data>
 		<key>Modules/AIBudsMagicHelper.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		1kJGuG/V8+uFKcL1TuqSLbc88ko=
+		RyO5ECdDXOyyC4uRzT6yicGPuds=
 		</data>
 		<key>Modules/AIBudsMagicHelper.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		xJEH2JbMHomwnm2M08N4vsW2Mv0=
+		ai4RcQq6BT/+nWLa5wEe+5JDzrg=
 		</data>
 		<key>Modules/AIBudsMagicHelper.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		FC70WO0fXAMJtJoz7w4VVpWy7+E=
+		a84E2TFT1PyPXZTV7id9PGy+BQU=
 		</data>
 		<key>Modules/AIBudsMagicHelper.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		xJEH2JbMHomwnm2M08N4vsW2Mv0=
+		ai4RcQq6BT/+nWLa5wEe+5JDzrg=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -55,63 +55,63 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/vmH2HDAbFXoRK6rcXeJXDx9NJXZAkzyvUBYw5IWP+w=
+			9YaLEm8W6c62s52K1tu/Ykbk7s2wn6p5xiI02AdeQbQ=
 			</data>
 		</dict>
 		<key>Modules/AIBudsMagicHelper.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			otGtd6yf+wk+rZIPP3QlpxHKt7eWVau0Ks/ZID+X0cA=
+			I8MqL04UBebnqwlWaoFArurZIEWlFLC7jzzhgp/EXK4=
 			</data>
 		</dict>
 		<key>Modules/AIBudsMagicHelper.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Wd7i/UEF9tb/udMdWmHXcCMOW2YBWevwyltifEckSsA=
+			bHbRinxCJ1hvB9penbMCWe22ZhnWruFiFto6wNGDjSU=
 			</data>
 		</dict>
 		<key>Modules/AIBudsMagicHelper.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			MjMyE33tIWAoYsA9/Dlxx39Hyedt+J4Uxvchmw3KiV0=
+			t/BbHiaOZYMM1Q9GFM0XIJUuvr29O4IspjCh7T+BUvs=
 			</data>
 		</dict>
 		<key>Modules/AIBudsMagicHelper.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Wd7i/UEF9tb/udMdWmHXcCMOW2YBWevwyltifEckSsA=
+			bHbRinxCJ1hvB9penbMCWe22ZhnWruFiFto6wNGDjSU=
 			</data>
 		</dict>
 		<key>Modules/AIBudsMagicHelper.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			otGtd6yf+wk+rZIPP3QlpxHKt7eWVau0Ks/ZID+X0cA=
+			I8MqL04UBebnqwlWaoFArurZIEWlFLC7jzzhgp/EXK4=
 			</data>
 		</dict>
 		<key>Modules/AIBudsMagicHelper.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			oZuc0q5r+mADPKnYMnN+guszQwV/0hQH/Xc3aMRyaIk=
+			xer+w1WWop4QlJ0krOTcdwZMDR/DxWvhbO48u9uBUYM=
 			</data>
 		</dict>
 		<key>Modules/AIBudsMagicHelper.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sip+cBBw3UyoX2D/I3NKk6lPn49w8zCboA+pEmH83hk=
+			v1mq/Tje5SM93b4rzB4N/w31vY3jxnfpdwvaLLtpu6c=
 			</data>
 		</dict>
 		<key>Modules/AIBudsMagicHelper.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			oZuc0q5r+mADPKnYMnN+guszQwV/0hQH/Xc3aMRyaIk=
+			xer+w1WWop4QlJ0krOTcdwZMDR/DxWvhbO48u9uBUYM=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

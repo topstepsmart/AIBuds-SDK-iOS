@@ -1,8 +1,8 @@
 # RELEASES
 
-## V1.0.1-beta.37 (Build 20261218001)
+## V1.0.1-beta.38 (Build 20261223001)
 
-**Release date:** 2026-12-18
+**Release date:** 2026-12-23
 
 ### Features
 
@@ -66,6 +66,7 @@
 - **Breaking change:** Removed the `requestQueryVideoRecordDirectionInfo(_:)` method introduced in beta.34. Apps that used it should read `videoRecordDirectionInfo` when the device is ready and listen for orientation changes.
 - Bump MagicHelper SDK to 2.15.0.
 - Improved compatibility with battery data formats used by dual-battery ABMate glasses.
+- Fixed an issue that could cause the app to crash due to excessive memory usage.
 - Improved SDK stability.
 
 ## V1.0.0 (Build 20260824001)

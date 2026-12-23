@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.0.1-beta.38 build20261223001 (2026-12-23)
+
+- Fixed an issue that could cause the app to crash due to excessive memory usage.
+
 ## V1.0.1-beta.37 build20261218001 (2026-12-18)
 
 - Bump MagicHelper SDK to 2.15.0.

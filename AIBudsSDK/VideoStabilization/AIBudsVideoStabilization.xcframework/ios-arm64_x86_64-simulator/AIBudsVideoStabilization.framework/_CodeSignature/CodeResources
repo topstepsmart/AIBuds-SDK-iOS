@@ -6,43 +6,43 @@
 	<dict>
 		<key>Headers/AIBudsVideoStabilization-Swift.h</key>
 		<data>
-		60v92Eg2evgqpVUlmNB6T8OEYMU=
+		g1CjhhwQjTYG5gXo7Z66A6psL5Y=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		CS02J3GGW62G2exiGrR7T19lL/0=
+		Nnr+5oZXf4HexGQXkRksUa/ndV8=
 		</data>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		8cNkPs8VNruOrC27HLOXnZDRQ6s=
+		9oVI1QJqQl9Wx/V21KD1JK3PqME=
 		</data>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		rZJGyCbIB48Jv+0gD2RNPF3dZwo=
+		atFnPM0W1QUwTFGVXUEPfsq7CEk=
 		</data>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		ajw2KWkerpjJyiYm2XCbOswXzBc=
+		Ux2yGTci5V2BgGY2w0T8hQFwac4=
 		</data>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		rZJGyCbIB48Jv+0gD2RNPF3dZwo=
+		atFnPM0W1QUwTFGVXUEPfsq7CEk=
 		</data>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		8cNkPs8VNruOrC27HLOXnZDRQ6s=
+		9oVI1QJqQl9Wx/V21KD1JK3PqME=
 		</data>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		F4HZzaKhgh3CBPZzGDwsOz8HR4A=
+		V1Ub52ssRpf7HI+pZOhyqMVyoZI=
 		</data>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		5mg1fgRsOsvqJ1Oe2M6nwMY7U5s=
+		5HmYCb9r5oN2AisZmLpvoNJc62E=
 		</data>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		F4HZzaKhgh3CBPZzGDwsOz8HR4A=
+		V1Ub52ssRpf7HI+pZOhyqMVyoZI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -55,63 +55,63 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ARKi6m3jaZdB5yH+ae4ii5UYKfKPLj9N93SxBiAleS4=
+			Jvi620mkHQ3y4VAMCt+afLHTk8po61OZfApCdF9B2xY=
 			</data>
 		</dict>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			F8gGOy6QU/vwKjx+HexlPKikg6/cBxrhcwDUaGBHxu0=
+			9A/m6U9aVbyoiR3aqkpOjMLRVruq1O5PlH5LikVQeQM=
 			</data>
 		</dict>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			D7isEtBdIDuOevBMCnFaD8GchE7WWLrgkKztH1cZRdE=
+			G4ZUox7lm61VwLLpMdRk8JnnZ8tymBXtx02hf1Szk0Y=
 			</data>
 		</dict>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+e50esswQzBJlQxjC7g8z/t5gnt/z45dceX7oiThniI=
+			tDzrCG1bQcM2JYyjgwyJ7bx7rCwZL9d+DcxxRP5TubE=
 			</data>
 		</dict>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			D7isEtBdIDuOevBMCnFaD8GchE7WWLrgkKztH1cZRdE=
+			G4ZUox7lm61VwLLpMdRk8JnnZ8tymBXtx02hf1Szk0Y=
 			</data>
 		</dict>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			F8gGOy6QU/vwKjx+HexlPKikg6/cBxrhcwDUaGBHxu0=
+			9A/m6U9aVbyoiR3aqkpOjMLRVruq1O5PlH5LikVQeQM=
 			</data>
 		</dict>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EK6ACRwgyDSz13+20y7VtE/j7mQZm6GgMpF8yqCfQvA=
+			SPMbIMxl020DaFyA+pI+GCyWWRe5veAsiktS5fqs1JE=
 			</data>
 		</dict>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IV+IKd5O3WbqUg/frmg6+Z4sLumBN66wsGx8eBGKMRg=
+			yvxnfGaJo6CMYGpqLR313cbX9X3lTMlvmLdfRlmeqEg=
 			</data>
 		</dict>
 		<key>Modules/AIBudsVideoStabilization.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EK6ACRwgyDSz13+20y7VtE/j7mQZm6GgMpF8yqCfQvA=
+			SPMbIMxl020DaFyA+pI+GCyWWRe5veAsiktS5fqs1JE=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

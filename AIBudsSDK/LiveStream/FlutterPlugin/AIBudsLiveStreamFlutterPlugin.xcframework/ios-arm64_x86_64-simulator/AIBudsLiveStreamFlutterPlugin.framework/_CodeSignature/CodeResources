@@ -6,43 +6,43 @@
 	<dict>
 		<key>Headers/AIBudsLiveStreamFlutterPlugin-Swift.h</key>
 		<data>
-		WoUcHgXKY25hWwnCW2d9nQIfGUU=
+		Wq/BvrdNzGKgmCqJ51SOWJCPVNg=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		OfRssZj3IFIkPu/xIZVjYKBEDDQ=
+		l/1NAe9/ejPsF0+JAuqrv8tPbzU=
 		</data>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		3oqtso/lZi+OLZB7GbT65XExkzM=
+		9jS4Crf1iMKMF/Xx/NWyDz/PgEs=
 		</data>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		dqY1gFYCuML5qNT2NcutczCmTmk=
+		z/TuHWeuWMUqFWZEzw47om0zxGA=
 		</data>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		gzNU0isb73jX1yyINnqnU2nTkrA=
+		xgziEZGMmjm6j03ZG0pK5UYAnEo=
 		</data>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		dqY1gFYCuML5qNT2NcutczCmTmk=
+		z/TuHWeuWMUqFWZEzw47om0zxGA=
 		</data>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		3oqtso/lZi+OLZB7GbT65XExkzM=
+		9jS4Crf1iMKMF/Xx/NWyDz/PgEs=
 		</data>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		iFMWl1wsDmF35qryV7WGrDXdDhQ=
+		wa9pNK8ILPR6moa7YPU43B1fTaY=
 		</data>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		dBjoYNPlS4sOYHrO/bMfRXvgA90=
+		tHVES5EkmzcHUpd9bnXXSUuMmwY=
 		</data>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		iFMWl1wsDmF35qryV7WGrDXdDhQ=
+		wa9pNK8ILPR6moa7YPU43B1fTaY=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -55,63 +55,63 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			iKHrQOCm6Jrcwyd6urI+yU6nR9wYwt/7hEFEoQr+KSs=
+			iVX1LvHZZqI8I4Sr0wqp2pExRgdfB4JFC/XIHntxnks=
 			</data>
 		</dict>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Rv1V4qRFW1jnF3GkEww6WpvFfcrWQeOIiXj1RNOTQBA=
+			2916c4vxNCOthSWUQI2huWRywWRkMJ8rUjSM+PHk5aI=
 			</data>
 		</dict>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lqpLQ2Oa2V6XHuKXRtHnrtGSDdRMGzlaDcauRjsq6AQ=
+			L1cUlqPzGOsoputALcP1PAnKauraboPM6q68zwYdjOU=
 			</data>
 		</dict>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BadLrh2eiiBRxKJqZuCM6Abx4Qcql1kX1waxmEMEW4w=
+			OY3Ec9YRX45juJ/uD3Y8j3ctklUW3hXA7KPbSJMCWck=
 			</data>
 		</dict>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lqpLQ2Oa2V6XHuKXRtHnrtGSDdRMGzlaDcauRjsq6AQ=
+			L1cUlqPzGOsoputALcP1PAnKauraboPM6q68zwYdjOU=
 			</data>
 		</dict>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Rv1V4qRFW1jnF3GkEww6WpvFfcrWQeOIiXj1RNOTQBA=
+			2916c4vxNCOthSWUQI2huWRywWRkMJ8rUjSM+PHk5aI=
 			</data>
 		</dict>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ycx4CxjU+5Ar1Bd68tIV/I35TRby2UFhg90tka8qYiY=
+			Rh232mcO2L8c3FgxSOFaTbIvXmrqfNd/d3m6HQ9tERA=
 			</data>
 		</dict>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			M/hdq/Mnff8u9XO+QS7ckz30lgYtdNNqlzohLj0JraQ=
+			Vaq8foCGrv0ZwOUQLTJVZqS7SRMUTtzaIpDhGxlWKr0=
 			</data>
 		</dict>
 		<key>Modules/AIBudsLiveStreamFlutterPlugin.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ycx4CxjU+5Ar1Bd68tIV/I35TRby2UFhg90tka8qYiY=
+			Rh232mcO2L8c3FgxSOFaTbIvXmrqfNd/d3m6HQ9tERA=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

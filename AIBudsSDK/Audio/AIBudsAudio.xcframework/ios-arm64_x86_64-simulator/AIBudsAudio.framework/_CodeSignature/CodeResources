@@ -6,43 +6,43 @@
 	<dict>
 		<key>Headers/AIBudsAudio-Swift.h</key>
 		<data>
-		PsKxWxGjPHm6Q4JtNuk3KQMxxJA=
+		g/mIzRBNMENv8m/pp0O1pcODI4M=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		hcwoFXW+57dnuIzt3299l0AIK64=
+		ZfXqvhFe/LgLoavhSTKJoKrFJns=
 		</data>
 		<key>Modules/AIBudsAudio.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		F7KB82s8PED8//uy5R5ARx3W9Ok=
+		sVedLQaSqyCVLnJPrQqoGts7TeQ=
 		</data>
 		<key>Modules/AIBudsAudio.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		iWgkb3r6BDhdr+y/kUrhqSEa8eU=
+		RRBP7l26YcuV0tVGm4pXopNkoqM=
 		</data>
 		<key>Modules/AIBudsAudio.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		a76DWhedPyj4DL6NU4hGXT/Eijg=
+		e6Ndp9aTpnF0Gv3H60dMoOeypqQ=
 		</data>
 		<key>Modules/AIBudsAudio.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		H4ifi4xtVEyy4Ptgcvs92+CXsOk=
+		ov/nRmvvBVpdms4Qm06v685DYfY=
 		</data>
 		<key>Modules/AIBudsAudio.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		F7KB82s8PED8//uy5R5ARx3W9Ok=
+		sVedLQaSqyCVLnJPrQqoGts7TeQ=
 		</data>
 		<key>Modules/AIBudsAudio.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		U/nw+RLiO6B6O9WW5UbbHkMVeU0=
+		R58gGcOyfr7VFgf6A7wgynSzq5I=
 		</data>
 		<key>Modules/AIBudsAudio.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		5Zekm2la8sTiVw8LHTTazrgW/W4=
+		cKlAnj/zoT/QCVl9LV7bGvrRqbo=
 		</data>
 		<key>Modules/AIBudsAudio.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		qwratiqKv1YX64nqFHXTlbPxIeo=
+		73POml29aBbVQRxaxFQzhHNKCCA=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -51,63 +51,63 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OX517abDfOyYBBC3EaH/vRLB7TZCE8woZ8xTHOZPuxQ=
+			7lZittzjNV3ugC1zJfMXDYJ+wHIO0BENEiduvnHajc4=
 			</data>
 		</dict>
 		<key>Modules/AIBudsAudio.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Xeo9jsPJwP7gxF1yrpLmKa6dXpgxGVXc72Y+6dDUtMA=
+			RjxaaF3NAG8ySQ03mwo+JlSRm3gEG+zG3O+Rgbt3FDs=
 			</data>
 		</dict>
 		<key>Modules/AIBudsAudio.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			l1I4D3DGFWpZGhMFkVxL0U5CR+4eIxykAzX2NwVYIJo=
+			uAPgXDTNh+zegEikuxzd8KJ4V0IkVZSuu6VITlM/t0w=
 			</data>
 		</dict>
 		<key>Modules/AIBudsAudio.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3XAAkXE2CWH6TfpxvL5cH6Kijr62m3cxItBS6XUDvZM=
+			5Agdqdf6YJPltlKbi9NyursO8ZMFmaYrLDBiNLeOylg=
 			</data>
 		</dict>
 		<key>Modules/AIBudsAudio.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Zq2JndYyYGgKdl1LgjX5rR2FM12loZqWXH8y04sPMQw=
+			wpWJNNdnzeKZ3ReObLNAnXsW+e3ANaeIyv9Ah6Fb8K8=
 			</data>
 		</dict>
 		<key>Modules/AIBudsAudio.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Xeo9jsPJwP7gxF1yrpLmKa6dXpgxGVXc72Y+6dDUtMA=
+			RjxaaF3NAG8ySQ03mwo+JlSRm3gEG+zG3O+Rgbt3FDs=
 			</data>
 		</dict>
 		<key>Modules/AIBudsAudio.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aKQegTnq1HZrmGDhgWeBQJkSoIqulAyGd4GOOm0MQvk=
+			TGwzUxALuLOIup5pa5aiEPH/1cEYPNPh5qtRwNvWIfU=
 			</data>
 		</dict>
 		<key>Modules/AIBudsAudio.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			17eHCeAyr44ADGw6B2SwU6iL8t2UG0lxJQ4QqZdkitc=
+			Aw6uwz+GgHfCPDweyuhTijQqPh49hqxzbyWKD+q3ayI=
 			</data>
 		</dict>
 		<key>Modules/AIBudsAudio.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			frn62H5LcSKTYB6ezKzgp4j3js+ujariX2mAJOkJB9U=
+			mRhBIfFlz9ry/V2cqT6oWxHEy/2bZQOKR51lCoNBIzM=
 			</data>
 		</dict>
 	</dict>

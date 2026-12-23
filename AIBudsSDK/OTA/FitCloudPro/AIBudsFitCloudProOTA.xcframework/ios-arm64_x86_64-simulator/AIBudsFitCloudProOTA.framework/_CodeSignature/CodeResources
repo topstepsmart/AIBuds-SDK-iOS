@@ -6,43 +6,43 @@
 	<dict>
 		<key>Headers/AIBudsFitCloudProOTA-Swift.h</key>
 		<data>
-		6DwVp8xzQo8yeSyYeFlGfFW0JtI=
+		+/Uzj31iE2M/Loy0vTCBjxEdHUg=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		iSjaP08wlIGVYfhihtQlQt4Sep8=
+		tgkEUhef/GPR7ad67+QS1QmyJaY=
 		</data>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		/5T39LGeUw+4RDm6V62q7mfuCsw=
+		VguCtzCtuG5oVmvfczZeoxeWrjE=
 		</data>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		zcSL33pintTIN4sj2VIoSmyaB0M=
+		hfbJjoKK3pke1xnaSY6WiHk/C0k=
 		</data>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		i4vPD9A9+9SKI4/TML0hw7U7teU=
+		qSlVLCLfy/Dz/xOToCIIx5CKdwg=
 		</data>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		zcSL33pintTIN4sj2VIoSmyaB0M=
+		hfbJjoKK3pke1xnaSY6WiHk/C0k=
 		</data>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		/5T39LGeUw+4RDm6V62q7mfuCsw=
+		VguCtzCtuG5oVmvfczZeoxeWrjE=
 		</data>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		52Q67918eaMzSFsbY2xPG17l0N4=
+		F1U8HsXBUtMM7oJEyFyKvjlrwf4=
 		</data>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		P3arcfAa3yBCcOg6b/ojBv7HON4=
+		SoDn2hPQe41T/K/wCP2rsFq2QIE=
 		</data>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		52Q67918eaMzSFsbY2xPG17l0N4=
+		F1U8HsXBUtMM7oJEyFyKvjlrwf4=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -55,63 +55,63 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jtJmJiiscmFid3svE6OrEElMskuvY+OOwle+GtPwWTc=
+			VIbhF2bOCX6TJ3qb5Mqhj3EcuwSf6tIQ4vKeugfJH1U=
 			</data>
 		</dict>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jTLPjfbzugLQAZDGTLwizmM5+24gdGMmmbYpupYIxJ0=
+			lOTC3BuBF17pBBWM53TpB9PS8Mni33+3NrtJ+crUXhs=
 			</data>
 		</dict>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			TTxbbYI0zQDJhZa7RKOrJnhtTgIm6Ny9DX2eEHa6bDo=
+			H4Sf3W5ih5u0YU0WOon2rzHX2B9e+Zmv+wqp9Fps7yg=
 			</data>
 		</dict>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			a9F92htRxmu00KuAS7/eMBYeNiYSIntN9ezbQhs/Wzk=
+			uQF0xtlBUekskMT4t6NUNif+mM3TrX6QfZOi25o1x5c=
 			</data>
 		</dict>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			TTxbbYI0zQDJhZa7RKOrJnhtTgIm6Ny9DX2eEHa6bDo=
+			H4Sf3W5ih5u0YU0WOon2rzHX2B9e+Zmv+wqp9Fps7yg=
 			</data>
 		</dict>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jTLPjfbzugLQAZDGTLwizmM5+24gdGMmmbYpupYIxJ0=
+			lOTC3BuBF17pBBWM53TpB9PS8Mni33+3NrtJ+crUXhs=
 			</data>
 		</dict>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dgSqKGZwGBDg6VVdVYPkZX/A05WzEHR26XeszTBn6Bk=
+			fP2E/c8fL5F6r3eoXF7yNPAU6pKsVQZVk/VHUA+i6yk=
 			</data>
 		</dict>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4Ki97viOArt9HikkwUHFqziAVtw/UdwB4cbpYwsa0yo=
+			oiWAji5O/9HCbAAWIQcg7fXq1bmaJBtFs16AqYKN0V0=
 			</data>
 		</dict>
 		<key>Modules/AIBudsFitCloudProOTA.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dgSqKGZwGBDg6VVdVYPkZX/A05WzEHR26XeszTBn6Bk=
+			fP2E/c8fL5F6r3eoXF7yNPAU6pKsVQZVk/VHUA+i6yk=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
