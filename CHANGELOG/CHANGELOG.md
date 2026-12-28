@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.0.1-beta.39 build20261228001 (2026-12-28)
+
+- Fixed an issue that could leave ABMate devices in camera firmware update mode if the user canceled the connection to the device’s Wi-Fi hotspot or the connection failed.
+
 ## V1.0.1-beta.38 build20261223001 (2026-12-23)
 
 - Fixed an issue that could cause the app to crash due to excessive memory usage.

@@ -1,8 +1,8 @@
 # RELEASES
 
-## V1.0.1-beta.38 (Build 20261223001)
+## V1.0.1-beta.39 (Build 20261228001)
 
-**Release date:** 2026-12-23
+**Release date:** 2026-12-28
 
 ### Features
 
@@ -67,6 +67,7 @@
 - Bump MagicHelper SDK to 2.15.0.
 - Improved compatibility with battery data formats used by dual-battery ABMate glasses.
 - Fixed an issue that could cause the app to crash due to excessive memory usage.
+- Fixed an issue that could leave ABMate devices in camera firmware update mode if the user canceled the connection to the device’s Wi-Fi hotspot or the connection failed.
 - Improved SDK stability.
 
 ## V1.0.0 (Build 20260824001)
