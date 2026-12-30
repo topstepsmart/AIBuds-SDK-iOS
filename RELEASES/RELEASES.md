@@ -1,8 +1,8 @@
 # RELEASES
 
-## V1.0.1-beta.39 (Build 20261228001)
+## V1.0.1 (Build 20261231001)
 
-**Release date:** 2026-12-28
+**Release date:** 2026-12-31
 
 ### Features
 
